@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Hardware Pipeline & Acceleration Structures
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 2. RT Tier & Budget Selection Guide
+## RT Tier & Budget Selection Guide
 
 | Target Hardware | Recommended RT Tier | Denoiser | Notes |
 |---|---|---|---|

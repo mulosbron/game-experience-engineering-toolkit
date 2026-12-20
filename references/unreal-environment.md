@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Materials, Shading Models & Texture Settings
+## Materials, Shading Models & Texture Settings
 
 - **Texture Import & Compression Rules:**
   - `Albedo / Base Color`: `sRGB = True`, `BC7` or `DXT1 (BC1)`.
@@ -25,7 +25,7 @@
 
 ---
 
-## 2. Atmosphere, Fog, Clouds & Dynamic Weather
+## Atmosphere, Fog, Clouds & Dynamic Weather
 
 - **Sky Atmosphere + Exponential Height Fog (Mandatory Rule):**
   - `Project Settings → Rendering → Support Sky Atmosphere Affecting Height Fog = True`.
@@ -45,7 +45,7 @@
 
 ---
 
-## 3. Water, Foliage & RVT (Runtime Virtual Texturing)
+## Water, Foliage & RVT (Runtime Virtual Texturing)
 
 - **Interactive Water (`BP_FluidSim01`):** `Ripple Solver` or `<10 cm Shallow Water`; keep simulation box compact with `Follow Player`, bind dynamic force components to foot/calf/pelvis sockets (`VInterpTo`).
 - **Wind & Grass Interaction:** Global `MPC_Wind` + `MPC_PlayerPosition` (`Radius ~100`, `Z offset -50`, `bend strength 50`). **Disable 6-particle spring trail on `LOD1+` via static switch**.
@@ -58,7 +58,7 @@
 
 ---
 
-## 4. Geometry, Nanite, Culling & World Partition
+## Geometry, Nanite, Culling & World Partition
 
 - **Nanite & Tessellation:**
   - **Weighted Normals are mandatory** when `Nanite Tessellation / Displacement` is enabled to prevent hard corner tears.

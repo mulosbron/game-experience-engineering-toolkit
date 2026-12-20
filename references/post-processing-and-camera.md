@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. HDR, Tone Mapping & Color Grading
 
@@ -45,7 +45,7 @@
 
 ---
 
-## 2. ACES vs. AgX Quick Selection Guide
+## ACES vs. AgX Quick Selection Guide
 
 | Criterion | ACES | AgX |
 |---|---|---|

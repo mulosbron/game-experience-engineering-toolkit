@@ -5,7 +5,7 @@
 
 # Audio & Immersion — 100-Point Critique Rubric
 
-## 1. 10-Criterion Scoring Matrix
+## Scoring Matrix (10 Criteria)
 
 | # | Criterion | 0–3 Critical Failure | 4–6 Mediocre / Artificial | 7–10 Production Quality | Reference |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2. Standard Audit Output Template (Mode A)
+## Standard Audit Output Template (Mode A)
 
 ```markdown
 ### Overall Score: X / 100
@@ -59,7 +59,7 @@
 
 ---
 
-## 3. Instant Red Flags (Catch Immediately)
+## Instant Red Flags (Catch Immediately)
 
 If any of the following appear, flag immediately as **Critical Failure (0–3)**:
 - 🚩 Binary (`0 -> 100`) single-raycast occlusion snaps, or player capsule blocking its own occlusion ray

@@ -4,7 +4,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 1. Project Profile & Constraints (Mandatory Start)
+## Project Profile & Constraints (Mandatory Start)
 
 - **Game Name / Concept:** `[Project name]`
 - **Dimension:** `[2D / 2.5D / 3D]`
@@ -16,7 +16,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 2. Material & Surface Architecture (`references/materials-and-surfaces.md`)
+## Material & Surface Architecture (`references/materials-and-surfaces.md`)
 
 - **Workflow:** `PBR Metallic/Roughness` (Albedo `sRGB=True`; Normal/Roughness/Metallic/AO/Height/Mask **`sRGB=False`**)
 - **Normal Blending Standard:** `RNM (Reoriented Normal Mapping)` (`Whiteout` on budget tiers) — *never linear `lerp`*
@@ -29,7 +29,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 3. Geometry, LOD, Instancing & Culling (`references/geometry-and-detail.md`)
+## Geometry, LOD, Instancing & Culling (`references/geometry-and-detail.md`)
 
 - **Geometry Path:** `[Nanite (PC/Console) / Clean LOD0–3 (Mobile/VR/Handheld)]`
 - **Nanite Red Lines:** **`Weighted Normals` mandatory** if Nanite Tessellation is used; **glass/translucent surfaces kept as separate Non-Nanite meshes**
@@ -43,7 +43,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 4. Atmosphere, Sky & Weather (`references/atmosphere-and-sky.md`)
+## Atmosphere, Sky & Weather (`references/atmosphere-and-sky.md`)
 
 - **Sky:** `[Physical Sky Atmosphere (Rayleigh/Mie/Ozone) / Sky Dome / Godot shader_type sky / 2D Parallax]`
 - **Fog Architecture:** `Exponential Height Fog` (**`Fog Inscattering` & `Directional Inscattering = BLACK`**) + `[Volumetric/Froxel Fog — GridPixelSize: 8 / 12 / 16]` + `IGN / Blue Noise` dithering
@@ -52,7 +52,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 5. Water & Foliage (`references/water.md` + `references/foliage-and-nature.md`)
+## Water & Foliage (`references/water.md` + `references/foliage-and-nature.md`)
 
 | System | Selected Technology | Critical Parameter / Constraint |
 |---|---|---|
@@ -64,7 +64,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 6. World Architecture & Environmental Storytelling (`references/world-building.md`)
+## World Architecture & Environmental Storytelling (`references/world-building.md`)
 
 - **Landscape / Map Sizing:** *(Verify via `scripts/landscape_streaming_calc.py`)*
   - Size: `[X × X km]` | Quads/Sections/Components: `[63×63 / 2×2 / 32×32, etc.]` | Partition Grid Size: `[2]`
@@ -78,7 +78,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 7. Implementation Milestones
+## Implementation Milestones
 1. Greybox & Ergonomic Scale Validation (`1:1` heights, door/corridor clearances, camera sweep)
 2. Texel Density Lock (`texel_density_calc.py`) + Master Materials + Asset Zoo
 3. Atmosphere, Fog (`Inscattering = BLACK`), Base Water & `MPC_Weather` / `MPC_Wind`
@@ -88,7 +88,7 @@ Used by `agents/environment-tech-artist.md` in **Mode B (Build from Scratch)** t
 
 ---
 
-## 8. Engine Startup Checklist & Verification
-1. Apply baseline project settings and CVars from `references/engine-profiles/{engine}-environment.md`.
+## Engine Startup Checklist & Verification
+1. Apply baseline project settings and CVars from `references/{engine}-environment.md`.
 2. Audit the Asset Zoo map using `Texel Density`, `Shader Complexity`, `Buffer Visualization (BaseColor / Roughness / WorldNormal)`, and `Nanite Overview` (if applicable).
 3. Submit `scripts/texel_density_calc.py` and `scripts/landscape_streaming_calc.py` outputs to `agents/performance-qa-auditor.md`.

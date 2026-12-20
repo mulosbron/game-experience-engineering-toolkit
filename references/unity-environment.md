@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Material, Shader Graph & Texture Import Rules
+## Material, Shader Graph & Texture Import Rules
 
 - **Texture Importer Settings:**
   - `Albedo`: `sRGB (Color Texture) = True`.
@@ -20,7 +20,7 @@
 
 ---
 
-## 2. Atmosphere, Sky, Fog & Water
+## Atmosphere, Sky, Fog & Water
 
 - **HDRP Atmosphere:** `Volume` → `Visual Environment` + `Physically Based Sky` + `Fog` (`Volumetric Fog` enabled, tune `Volumetric Fog Budget` for froxel density) + `Volumetric Clouds` (half-res + temporal).
 - **URP Atmosphere:** Lightweight `Procedural Skybox` or custom `Sky Dome` + `Exponential` / `Exponential Squared` Height Fog. Use cheap cone/screen-space light shafts on Mobile/Switch rather than heavy raymarching.
@@ -31,7 +31,7 @@
 
 ---
 
-## 3. Foliage, Terrain Grass & Ground Blending
+## Foliage, Terrain Grass & Ground Blending
 
 - **URP / HDRP Terrain Grass Settings:**
   - Scatter Mode: **`Instanced`**, **`GPU Instancing = ON`**.
@@ -42,7 +42,7 @@
 
 ---
 
-## 4. Geometry, Culling & Splines (World Building)
+## Geometry, Culling & Splines (World Building)
 
 - **GPU-Driven & Instancing:** Use Unity 6 **`GPU Resident Drawer`** + `BatchRendererGroup` or `Graphics.DrawMeshInstancedIndirect` for repeated static environments.
 - **Culling:** Bake `Occlusion Culling` (`Occluder Static` / `Occludee Static`) for solid walls + configure `Camera.layerCullDistances` for small props.

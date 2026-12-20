@@ -12,7 +12,7 @@
 
 ---
 
-## 1. Dimension Matrix
+## Dimension Matrix
 
 | Technique / System | 2D (Celeste, Hollow Knight) | 2.5D (Inside, Ori, Diablo) | 3D (FPS, TPS, Action, Racing) |
 |---|---|---|---|
@@ -32,7 +32,7 @@
 
 ---
 
-## 2. Camera & Genre Matrix
+## Camera & Genre Matrix
 
 | Technique / System | FPS | TPS / Action | Top-Down / Isometric | Platformer / Side-Scroller | Fighting / Beat'em Up | VR |
 |---|---|---|---|---|---|---|
@@ -48,7 +48,7 @@
 
 ---
 
-## 3. Platform & Budget Matrix
+## Platform & Budget Matrix
 
 | Technique / System | High-End PC (60–120 FPS) | PS5 / Xbox Series X (60 FPS) | Mid PC / Steam Deck / Switch | Mobile (iOS / Android) |
 |---|---|---|---|---|

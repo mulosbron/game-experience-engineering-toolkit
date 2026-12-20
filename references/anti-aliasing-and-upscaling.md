@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Spatial & Temporal Anti-Aliasing (AA)
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 2. Quick AA & Upscaling Selection Table
+## Quick AA & Upscaling Selection Table
 
 | Game Profile | Primary Recommendation | Alternative / Fallback | Forbidden |
 |---|---|---|---|

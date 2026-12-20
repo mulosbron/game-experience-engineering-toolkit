@@ -6,7 +6,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode A (Audit Existing Game)*
 
 ---
 
-## 1. 10-Point LookDev & Lighting Rubric (0–10 per Criterion)
+## LookDev and Lighting Rubric (10 Criteria, 0 to 10 Each)
 
 | # | Criterion | 0–3 (Critical Defect) | 4–6 (Mediocre / Artificial) | 7–10 (Production Quality) | Reference |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode A (Audit Existing Game)*
 
 ---
 
-## 2. Standard Audit Output Template
+## Standard Audit Output Template
 
 ```markdown
 ### Game Profile Summary
@@ -52,7 +52,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode A (Audit Existing Game)*
 
 ---
 
-## 3. Instant Red Flags (Catch Immediately)
+## Instant Red Flags (Catch Immediately)
 - Sky color banding → 16-bit float HDR disabled or missing Film Grain/Dither.
 - Bright neon/fire skewing to ugly pink/yellow → ACES gamut clipping → switch to **AgX** or balance emissive intensity.
 - Character melting into dark floor → Missing `Capsule Shadows` + subtle `Rim Light`.

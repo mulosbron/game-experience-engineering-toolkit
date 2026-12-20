@@ -6,7 +6,7 @@
 
 # VFX & Physics — Technical Diagnostics & Implementation Reference
 
-## 1. Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
+## Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
 
 ### A. Particle Systems, GPU & Niagara Architecture
 
@@ -53,7 +53,7 @@
 
 ---
 
-## 2. Quick Calibration & Budget Table
+## Quick Calibration & Budget Table
 
 | System / Parameter | 2D / Mobile / Switch | Mid PC / Console (60 FPS) | High-End PC / AAA | Critical Warning |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@
 
 ---
 
-## 3. Implementation Checklist (Audit & Build)
+## Implementation Checklist (Audit & Build)
 
 - [ ] Are all particle systems bound to an Effect Type / Pool / Max Instance cap?
 - [ ] Have dense non-gameplay-collision particles been moved to GPU Compute?

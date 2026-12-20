@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Project & Renderer Settings (`DefaultEngine.ini` / `DefaultScalability.ini`)
+## Project & Renderer Settings (`DefaultEngine.ini` / `DefaultScalability.ini`)
 
 ```ini
 [/Script/Engine.RendererSettings]
@@ -47,7 +47,7 @@ bNeedsShaderStableKeys=True
 
 ---
 
-## 2. Profiling Commands & Launch Flags
+## Profiling Commands & Launch Flags
 
 ### Standalone / Packaged Capture Flags
 ```bash
@@ -85,7 +85,7 @@ UnrealEditor-Cmd.exe MyProject.uproject -run=ShaderPipelineCacheTools expand \
 
 ---
 
-## 3. Debug Views & Visual Audits
+## Debug Views & Visual Audits
 
 | View / Tool | Location / Command | What to Look For |
 |---|---|---|
@@ -97,7 +97,7 @@ UnrealEditor-Cmd.exe MyProject.uproject -run=ShaderPipelineCacheTools expand \
 
 ---
 
-## 4. UE5-Specific Veto Traps
+## UE5-Specific Veto Traps
 
 1. **Blindly Increasing `r.Streaming.PoolSize`:** Setting a `6000 MiB` pool on an 8 GB GPU to silence warnings triggers driver/OOM crashes. Enforce `r.Streaming.LimitPoolSizeToVRAM=1` and the Albedo `1×` / Normal `0.5×` / Roughness `0.25×` rule first.
 2. **60+ Movable Shadow-Casting Lights:** Overflows the VSM page pool (`37.5 ms → 21 ms` real case). Set `Cast Shadows = OFF` on fill lights.

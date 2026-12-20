@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 | User Complaint / Scene Symptom | Technical Concept | Agent Intervention |
 |---|---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2. Production Standard: 4-Layer Hybrid Reflection Stack
+## Production Standard: 4-Layer Hybrid Reflection Stack
 
 Layer reflections in this order when building a new 3D game:
 

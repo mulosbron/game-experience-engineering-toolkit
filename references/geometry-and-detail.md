@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Virtual Geometry, GPU-Driven Pipeline & Meshlets
 
@@ -63,7 +63,7 @@
 
 ---
 
-## 2. Quick Geometry, Culling & Memory Reference Table
+## Quick Geometry, Culling & Memory Reference Table
 
 | System | Reference Value / Rule | Performance / Quality Note |
 |---|---|---|
@@ -75,7 +75,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 1. **Nanite & Glass Separation:** Verify in `Nanite Overview` that glass/translucent meshes are Non-Nanite and tessellated meshes carry Weighted Normals.
 2. **Draw Call & Instancing:** Group repeated props/kits into `ISM` / `Packed Level Actors (PLA)`; disable `HLOD` collision.
 3. **Culling Health:** Verify solid walls actually occlude interiors via `stat initviews` (UE5) or Occlusion Debug (Unity/Godot).

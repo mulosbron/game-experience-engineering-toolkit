@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Project Settings, Physics Engine & Skeleton/Retargeting Pipeline
+## Project Settings, Physics Engine & Skeleton/Retargeting Pipeline
 
 ### Critical Project Settings (`project.godot`)
 ```ini
@@ -31,7 +31,7 @@ anti_aliasing/quality/msaa_3d=2          ; MSAA or TAA for Hair Cards alpha-to-c
 
 ---
 
-## 2. Locomotion, Godot 4.6 IK & Procedural Node Order
+## Locomotion, Godot 4.6 IK & Procedural Node Order
 
 ### Godot 4.6 Native `SkeletonModifier3D` IK Pipeline
 Godot 4.6 replaces legacy `SkeletonIK3D` with stackable, deterministic `SkeletonModifier3D` nodes. Child nodes under `Skeleton3D` evaluate **top-to-bottom**:
@@ -59,7 +59,7 @@ Godot 4.6 replaces legacy `SkeletonIK3D` with stackable, deterministic `Skeleton
 
 ---
 
-## 3. Physics, Active Ragdoll, Cloth/Hair & Facial/Skin/Eye Setup
+## Physics, Active Ragdoll, Cloth/Hair & Facial/Skin/Eye Setup
 
 ### Ragdoll & Active Ragdoll (Hooke's Law + Jolt Physics)
 - **Scaling Rule (CRITICAL):** Scale the model/skeleton to its final size **BEFORE** running **`Create Physical Skeleton`**! Scaling afterward corrupts `PhysicalBone3D` joints and centers of mass.
@@ -85,7 +85,7 @@ Godot 4.6 replaces legacy `SkeletonIK3D` with stackable, deterministic `Skeleton
 
 ---
 
-## 4. Debug Views & Budget Control
+## Debug Views & Budget Control
 
 | Tool / View | What to Inspect |
 |---|---|

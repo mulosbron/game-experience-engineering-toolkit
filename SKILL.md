@@ -11,7 +11,7 @@ This skill operates in two modes—**Mode A (Audit Existing Game)** and **Mode B
 
 ---
 
-## 1. Mandatory First Step: Game Profile Intake
+## Mandatory First Step: Game Profile Intake
 
 **RULE:** Before routing to any specialist agent or recommending a single rendering, animation, VFX, physics, audio, or optimization technique, lock down the game's profile. If the user has not provided these details, ask in one concise block; if already stated, confirm silently and proceed straight to filtering.
 
@@ -26,7 +26,7 @@ This skill operates in two modes—**Mode A (Audit Existing Game)** and **Mode B
 
 ---
 
-## 2. Specialist Agent Routing Matrix
+## Specialist Agent Routing Matrix
 
 Route every request to the primary owning agent(s). For multi-domain requests (e.g., *"My 3D TPS looks flat, hits feel weak, and FPS drops to 40"*), invoke each relevant specialist in order and pass all proposals through `agents/performance-qa-auditor.md` as the final gate.
 
@@ -41,7 +41,7 @@ Route every request to the primary owning agent(s). For multi-domain requests (e
 
 ---
 
-## 3. Working Modes
+## Working Modes
 
 ### Mode A — Audit Existing Game (Critique & Root-Cause Diagnosis)
 1. **Lock Game Profile** (Step 1) and run each active agent's `tools/*-game-type-filter.md`.
@@ -52,13 +52,13 @@ Route every request to the primary owning agent(s). For multi-domain requests (e
 
 ### Mode B — Build from Scratch (Production Blueprint)
 1. **Lock Game Profile** (Step 1) and strip all `❌ DO NOT USE / SKIP` technologies via `tools/*-game-type-filter.md`.
-2. **Populate** the active agent's `tools/*-blueprint.md` template with exact settings from `references/engine-profiles/{unreal,unity,godot}-*.md`.
+2. **Populate** the active agent's `tools/*-blueprint.md` template with exact settings from `references/{unreal,unity,godot}-*.md`.
 3. **Run** the relevant `scripts/*.py` calculators to lock baseline numerical budgets (frame ms, VRAM, texel density, bone counts, hit-stop frames, voice counts).
 4. **Validate** the full stack against `agents/performance-qa-auditor.md` before finalizing.
 
 ---
 
-## 4. Cross-Agent Conflict & Veto Hierarchy
+## Cross-Agent Conflict & Veto Hierarchy
 
 1. **Final Budget Veto (`agents/performance-qa-auditor.md`):** No LookDev, Environment, Character, VFX, or Audio proposal may breach the target platform's frame-time (`ms`), VRAM, draw-call, voice, or PSO hitch ceiling. When over budget, `performance-qa-auditor` enforces structured degradation (upscaling, LOD bias, Hair Cards over Groom, baked flipbooks over 3D fluids, algorithmic over Convolution Reverb).
 2. **Shared Surface Contracts (`environment-tech-artist.md` <-> `gameplay-feel-vfx.md` & `audio-immersion-architect.md`):** Physical Materials / Surface Types (grass, concrete, metal, water, wood) are defined once in Environment and consumed identically by Impact VFX, Fracture modes, Occlusion transmission loss, and Footstep Surface Detection.
@@ -68,7 +68,7 @@ Route every request to the primary owning agent(s). For multi-domain requests (e
 
 ---
 
-## 5. Progressive Disclosure Index
+## Progressive Disclosure Index
 
 Load only the files needed for the current task—never dump all 73 files into context at once:
 
@@ -80,12 +80,12 @@ Load only the files needed for the current task—never dump all 73 files into c
   - VFX & Game Feel (2): `references/{vfx-and-physics,game-feel}.md`
   - Audio (1): `references/audio-immersion.md`
   - Performance (1): `references/performance-and-qa.md`
-- **Engine Profiles (18):** `references/engine-profiles/{unreal,unity,godot}-{lookdev,environment,animation,vfx-feel,audio,performance}.md`
+- **Engine Profiles (18):** `references/{unreal,unity,godot}-{lookdev,environment,animation,vfx-feel,audio,performance}.md`
 - **Tools (18):** `tools/{lookdev,environment,character,vfx-feel,audio,performance}-{game-type-filter,critique-rubric,blueprint}.md`
 
 ---
 
-## 6. CLI Calculator Scripts (12 Standard-Library Python 3 Tools)
+## CLI Calculator Scripts (12 Standard-Library Python 3 Tools)
 
 All scripts run with zero third-party dependencies and support `--help` and `--json`:
 

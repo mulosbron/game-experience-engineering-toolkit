@@ -6,7 +6,7 @@
 
 # Unreal Engine 5 — VFX, Physics & Game Feel Engine Profile
 
-## 1. Niagara VFX, Pooling, Scalability & Fluid Setup
+## Niagara VFX, Pooling, Scalability & Fluid Setup
 
 ### A. Effect Types, Pooling & Budgets (Mandatory Foundation)
 Assign a `UNiagaraEffectType` to every production Niagara system; never ship bare systems:
@@ -43,7 +43,7 @@ fx.MaxGPUParticlesSpawnPerFrame=50000     ; GPU spawn ceiling
 
 ---
 
-## 2. Chaos Destruction, Physics & Screen-Space VFX
+## Chaos Destruction, Physics & Screen-Space VFX
 
 ### A. Chaos Destruction & Debris Optimization
 - **Architectural Split:** Gameplay state (HP, score, loot) -> **Destroyable Actor**; physical fracturing -> **Destructible (`Geometry Collection`)**.
@@ -62,7 +62,7 @@ fx.MaxGPUParticlesSpawnPerFrame=50000     ; GPU spawn ceiling
 
 ---
 
-## 3. Game Feel Setup (Hit Stop, Camera, Controls & Haptics)
+## Game Feel Setup (Hit Stop, Camera, Controls & Haptics)
 
 | Game Feel System | UE5 Implementation Details |
 |---|---|
@@ -75,7 +75,7 @@ fx.MaxGPUParticlesSpawnPerFrame=50000     ; GPU spawn ceiling
 
 ---
 
-## 4. Profiling & Debug Commands
+## Profiling & Debug Commands
 
 | Purpose | Command / Tool | What to Monitor |
 |---|---|---|

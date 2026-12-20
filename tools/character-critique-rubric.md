@@ -5,7 +5,7 @@
 
 ---
 
-## 10-Criterion Audit Rubric
+## Audit Rubric (10 Criteria)
 
 | # | Criterion | 0–3 Critical Failure | 4–6 Mediocre / Artificial | 7–10 Production Quality | Reference |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | **7** | **Hair Quality & LOD Switching (Groom / Hair Cards)** | Hair looks like a solid plastic helmet, card edges show harsh alpha cutouts, or transparency overdraw shimmers heavily. | Hair Cards are passable, but root/tip gradients are flat, depth is weak, or distant NPCs keep heavy Groom enabled. | `Shading Model = Hair` + Root/Tip gradient + `PDO` (`1 - DepthMap`) + `DitherTemporalAA` (or seamless `LOD0–1` Groom -> `LOD2+` Hair Cards). | `references/animation-and-characters.md` §1F |
 | **8** | **Facial Animation & Morph Target Integrity** | Talking characters only flap their jaw; no blinks/brow motion; morph targets break or vanish across LODs. | Basic lip-sync exists, but upper face (brows/eyelids/cheeks) is frozen and expressions feel wooden. | ARKit 52 Blend Shapes (or stylized equivalent) transferred across all LODs, lively eye/brow micro-motion, and synchronized `Binding Assets`. | `references/animation-and-characters.md` §1G |
 | **9** | **Eye & Skin Shading Realism** | "Dead doll" stare (flat eyeball, missing shadow/tear line) or uniform waxy/clay-like lifeless skin. | Basic SSS and eye gloss present, but missing T-zone oiliness, Clear Coat, or corneal parallax; Diffuse Cavity dirties skin. | `IOR 1.33` Eye Parallax + `Eye Shadow Mesh` + `Tear Line` + Dual-Lobe Skin SSS (oily T-zone + **Specular-Only Cavity**). | `references/animation-and-characters.md` §1G |
-| **10** | **Animation & Simulation Performance Budget** | Off-screen NPCs run full-rate IK/Cloth/Groom; Game Thread anim eval or Hair/Physics blows frame budget. | Hero budget is reasonable, but crowd scenes lack URO/culling or LOD bone reduction. | Within `animation_budget_calc.py` limits; URO / `CullUpdateTransforms` / LOD bone & card transitions active; parallel anim eval enabled. | `references/engine-profiles/*-animation.md` §4 |
+| **10** | **Animation & Simulation Performance Budget** | Off-screen NPCs run full-rate IK/Cloth/Groom; Game Thread anim eval or Hair/Physics blows frame budget. | Hero budget is reasonable, but crowd scenes lack URO/culling or LOD bone reduction. | Within `animation_budget_calc.py` limits; URO / `CullUpdateTransforms` / LOD bone & card transitions active; parallel anim eval enabled. | `references/*-animation.md` §4 |
 
 ---
 

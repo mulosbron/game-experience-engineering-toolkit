@@ -10,7 +10,7 @@
 
 ---
 
-## 1. Dimension Matrix (2D / 2.5D / 3D)
+## Dimension Matrix (2D / 2.5D / 3D)
 
 | Technology / Concept | 2D (Pixel / Vector / Spine) | 2.5D (Side-Scroller / Isometric 3D) | 3D (Full 3D Scene) |
 |---|---|---|---|
@@ -28,7 +28,7 @@
 
 ---
 
-## 2. Camera & Genre Matrix
+## Camera & Genre Matrix
 
 | Technology / Concept | FPS (60–120 FPS) | TPS / Open World | Top-Down / RTS / ARPG | Platformer | Racing (60–120 FPS) | VR (90–120 FPS) |
 |---|---|---|---|---|---|---|
@@ -46,7 +46,7 @@
 
 ---
 
-## 3. Platform Matrix
+## Platform Matrix
 
 | Technology / Concept | High-End PC (DX12 / Vulkan) | PS5 / Xbox Series X | Mid-Range PC & Handheld (Steam Deck / Series S) | Mobile (iOS Metal / Android Vulkan-GLES) |
 |---|---|---|---|---|

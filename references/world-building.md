@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Open World Streaming, Layers & Procedural Construction
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 2. Quick World Architecture & Composition Calibration Table
+## Quick World Architecture & Composition Calibration Table
 
 | Topic / System | Reference Value / Rule | Execution Note |
 |---|---|---|
@@ -59,7 +59,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 1. **Greybox & Scale Lock:** Validate human scale (`Scale Reference`), door/corridor clearances, and `Landmark` / `Leading Lines` sightlines before set dressing.
 2. **Storytelling & Clustering:** Dress spaces with `Large → Medium → Small` odd-number clusters (`3, 5`), **Mimesis** traces, and **Semiotics**; name variants `_A`, `_B`, `_C`.
 3. **Streaming & Collaboration:** Sign off `OFPA`, `World Partition`, `Data Layers`, and `HLOD` budgets with `agents/performance-qa-auditor.md`.

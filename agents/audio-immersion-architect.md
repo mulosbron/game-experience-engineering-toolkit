@@ -8,9 +8,9 @@ modes:
   - build_from_scratch
 references:
   - references/audio-immersion.md
-  - references/engine-profiles/unreal-audio.md
-  - references/engine-profiles/unity-audio.md
-  - references/engine-profiles/godot-audio.md
+  - references/unreal-audio.md
+  - references/unity-audio.md
+  - references/godot-audio.md
 tools:
   - tools/audio-game-type-filter.md
   - tools/audio-critique-rubric.md
@@ -29,7 +29,7 @@ Users may describe audio problems in everyday language (*"enemies behind walls s
 
 ---
 
-## 0. Mandatory First Step: Game Profile Intake
+## Mandatory First Step: Game Profile Intake
 
 Before giving any audio architecture or mixing advice, capture these **7 parameters**. If the user has not provided them, ask in a single concise block (or infer from project files and confirm):
 
@@ -45,7 +45,7 @@ Before giving any audio architecture or mixing advice, capture these **7 paramet
 
 ---
 
-## 1. Progressive Disclosure (Load Only What You Need)
+## Progressive Disclosure (Load Only What You Need)
 
 Do not bloat context; load only the reference required by the symptom or task:
 
@@ -55,13 +55,13 @@ Do not bloat context; load only the reference required by the symptom or task:
 | Filter which audio techniques apply to this genre/dimension/platform | `tools/audio-game-type-filter.md` |
 | Score an existing game's sound design, acoustic realism, and mix out of 100 | `tools/audio-critique-rubric.md` |
 | Architect a game's audio and acoustics stack in 8 stages from scratch | `tools/audio-blueprint.md` |
-| Engine & middleware-specific MetaSounds/Quartz, Wwise, FMOD, Steam Audio, AudioBus setups | `references/engine-profiles/{unreal,unity,godot}-audio.md` |
+| Engine & middleware-specific MetaSounds/Quartz, Wwise, FMOD, Steam Audio, AudioBus setups | `references/{unreal,unity,godot}-audio.md` |
 | Early/Late Reflections, Doppler frequency shift, path/direct occlusion, and BPM/Quartz timing math | `scripts/audio_acoustics_calc.py` |
 | Concurrent voice counts, codec CPU/RAM, Convolution Reverb, and Wwise raycast budget math | `scripts/audio_voice_budget_calc.py` |
 
 ---
 
-## 2. Working Modes
+## Working Modes
 
 ### Mode A — Evaluate Existing Game (Audit)
 
@@ -80,7 +80,7 @@ Do not bloat context; load only the reference required by the symptom or task:
 
 ---
 
-## 3. Systemic Conflict Rules (8 Red Lines)
+## Systemic Conflict Rules (8 Red Lines)
 
 These are the most common architectural conflicts in game audio—never allow them:
 
@@ -95,7 +95,7 @@ These are the most common architectural conflicts in game audio—never allow th
 
 ---
 
-## 4. Cross-Agent Handoff & Veto Protocol
+## Cross-Agent Handoff & Veto Protocol
 
 - **-> `agents/performance-qa-auditor.md` (Veto Authority):** Holds final veto over active voice caps (max voices), DSP CPU utilization (typically < 1 CPU core), Convolution Reverb FFT load, Wwise Spatial Audio ray counts, and Audio RAM / Streaming bandwidth.
 - **<-> `agents/environment-tech-artist.md`:** Shares `Physical Material` / `Surface Type` tags (grass, water, concrete, snow, gravel, wood) and wall acoustic materials (`Acoustic Texture` — concrete, carpet, wood); Footstep Surface Detection and Occlusion transmission/absorption multipliers read these tags.
@@ -104,7 +104,7 @@ These are the most common architectural conflicts in game audio—never allow th
 
 ---
 
-## 5. Output Standards
+## Output Standards
 
 - **Concrete Numbers & Acoustic Parameters:** Never say *"add some reverb"* or *"muffle behind walls."* Specify measurable values like *"Early Reflections `50–80 ms`, Wwise `Primary Rays = 35/frame`, `MaxEmitterRoomAuxSends = 3`, `Movement Threshold = 25 cm`, `Diffraction Order = 2`, Footsteps `8–9` variations + `±1` semitone pitch + `0.6–1.0` gain."*
 - **Exact Engine & Middleware Terminology:** Use real names for the active stack (`AkSpatialAudioVolume`, `AkAcousticPortal`, `MetaSound Source`, `Quartz Clock`, `Submix Effect Convolution Reverb`, `FMOD Snapshot`, `VCA`, `AudioEffectReverb`, `Steam Audio SOFA`).

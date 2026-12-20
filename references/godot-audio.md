@@ -6,7 +6,7 @@
 
 # Godot 4 — Audio & Immersion Engine Profile
 
-## 1. AudioBusLayout, Dynamic Mixing & Reverb Zones Setup
+## AudioBusLayout, Dynamic Mixing & Reverb Zones Setup
 
 ### A. Bus Hierarchy & Dynamic Mixing
 Configure `default_bus_layout.tres` in the bottom `Audio` panel:
@@ -22,7 +22,7 @@ Configure `default_bus_layout.tres` in the bottom `Audio` panel:
 
 ---
 
-## 2. Spatial Audio, Occlusion, Doppler & Middleware
+## Spatial Audio, Occlusion, Doppler & Middleware
 
 ### A. `AudioStreamPlayer3D` Spatial Settings
 - `attenuation_model`: Use `Inverse Distance` or `Logarithmic` for natural falloff; always cap `max_distance` (never leave unbounded).
@@ -40,7 +40,7 @@ Godot has no built-in automatic wall occlusion; add a lightweight raycast layer:
 
 ---
 
-## 3. Adaptive Music, Procedural Audio & Footstep Surface Detection
+## Adaptive Music, Procedural Audio & Footstep Surface Detection
 
 ### A. Adaptive Music (Godot 4.3+ Built-In Interactive Streams)
 Godot 4.3+ supports strong adaptive music natively without external middleware:
@@ -57,7 +57,7 @@ Godot 4.3+ supports strong adaptive music natively without external middleware:
 
 ---
 
-## 4. Profiling & Debug Tools
+## Profiling & Debug Tools
 
 | Purpose | Tool / Menu | What to Monitor |
 |---|---|---|

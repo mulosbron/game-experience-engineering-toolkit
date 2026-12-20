@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Renderer Selection & Lighting
+## Renderer Selection & Lighting
 
 - **Renderer Mode:**
   - `Forward+` (Vulkan/D3D12/Metal): PC/Console 3D & 2.5D — Clustered Forward supports many lights, native MSAA, and translucency simultaneously.
@@ -19,7 +19,7 @@
 
 ---
 
-## 2. Shadows & Ambient Occlusion
+## Shadows & Ambient Occlusion
 
 - **DirectionalLight3D (CSM):**
   - `Shadow Mode = Orthogonal` (2.5D/Top-Down) or `PSSM 4 Splits` (large 3D) + `Blend Splits = True` (`Cascade Blending`).
@@ -31,7 +31,7 @@
 
 ---
 
-## 3. Reflections
+## Reflections
 
 - **Hybrid Reflections (`WorldEnvironment` + `ReflectionProbe`):**
   - `SSR` (`WorldEnvironment → SSR`): Enable for glossy on-screen surfaces; balance `Max Steps` and `Roughness` cutoff.
@@ -40,7 +40,7 @@
 
 ---
 
-## 4. Post-Processing, Camera & Anti-Aliasing
+## Post-Processing, Camera & Anti-Aliasing
 
 - **`WorldEnvironment`:**
   - `Tonemap → Mode`: **`AgX`** (built into Godot 4.3+ — cleanest highlight roll-off for neons, fire, and stylized colors) or **`ACES`**.

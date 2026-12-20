@@ -5,7 +5,7 @@
 
 # VFX, Physics & Game Feel — 100-Point Critique Rubric
 
-## 1. 10-Criterion Scoring Matrix
+## Scoring Matrix (10 Criteria)
 
 | # | Criterion | 0–3 Critical Failure | 4–6 Mediocre / Artificial | 7–10 Production Quality | Reference |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2. Standard Audit Output Template (Mode A)
+## Standard Audit Output Template (Mode A)
 
 Always deliver audit findings in this structure:
 
@@ -61,7 +61,7 @@ Always deliver audit findings in this structure:
 
 ---
 
-## 3. Instant Red Flags (Catch Immediately)
+## Instant Red Flags (Catch Immediately)
 
 If you spot any of the following in a video, project, or codebase, immediately flag as **Critical Failure (0–3)**:
 - 🚩 Frame-rate dependent `lerp(current, target, 0.1)` for camera or movement smoothing

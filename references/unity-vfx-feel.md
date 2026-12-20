@@ -6,7 +6,7 @@
 
 # Unity — VFX, Physics & Game Feel Engine Profile
 
-## 1. VFX Graph, Shuriken & Single-Shader VFX Kit Setup
+## VFX Graph, Shuriken & Single-Shader VFX Kit Setup
 
 ### A. CPU (Shuriken) vs. GPU (VFX Graph) Selection
 - **Shuriken (`ParticleSystem`):** Best for 2D, Mobile, Switch, low particle counts (`<= 500`), or effects requiring C# collision/trigger callbacks. Always pool with `Stop Action = Disable` + `ObjectPool<ParticleSystem>` (never `Instantiate/Destroy` in combat loops).
@@ -30,7 +30,7 @@ Eliminate multi-material draw call spikes with a single-shader + single-atlas pi
 
 ---
 
-## 2. Physics, Destruction, Vehicles & 2D Platformer Stability
+## Physics, Destruction, Vehicles & 2D Platformer Stability
 
 ### A. Project Settings & Fixed Timestep
 - `Project Settings -> Time -> Fixed Timestep = 0.0166667` (60 Hz; `0.0083333` = 120 Hz for competitive action/racing), `Maximum Allowed Timestep = 0.05` (spiral-of-death guard).
@@ -44,7 +44,7 @@ Eliminate multi-material draw call spikes with a single-shader + single-atlas pi
 
 ---
 
-## 3. Game Feel Setup (Cinemachine, Controls, Tweens & Haptics)
+## Game Feel Setup (Cinemachine, Controls, Tweens & Haptics)
 
 | Game Feel System | Unity Implementation Details |
 |---|---|
@@ -57,7 +57,7 @@ Eliminate multi-material draw call spikes with a single-shader + single-atlas pi
 
 ---
 
-## 4. Profiling & Debug Tools
+## Profiling & Debug Tools
 
 | Purpose | Tool / View | What to Monitor |
 |---|---|---|

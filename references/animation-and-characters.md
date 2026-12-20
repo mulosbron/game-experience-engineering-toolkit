@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
+## Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
 
 ### A. Skeleton, Skinning (LBS / DQS) & Retargeting
 
@@ -70,7 +70,7 @@
 
 ---
 
-## 2. Quick Calibration & Budget Table
+## Quick Calibration & Budget Table
 
 *(Run `scripts/animation_budget_calc.py` and `scripts/spring_damper_calc.py` for automated calculations.)*
 
@@ -87,7 +87,7 @@
 
 ---
 
-## 3. Implementation Checklist (Audit & Build)
+## Implementation Checklist (Audit & Build)
 
 1. **Skinning & Scale Verification:** Switch to DQS or twist bones if LBS shows candy-wrapper collapse at wrists/shoulders; lock model scale before generating Godot ragdolls.
 2. **Locomotion & Foot Grounding:** Lock movement model (Capsule vs. Root Motion); eliminate robotic turns using `Foot Lock` curves + `Foot Placement` and `Additive Lean`.

@@ -6,7 +6,7 @@
 
 # Game Feel — Technical Diagnostics & Implementation Reference
 
-## 1. Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
+## Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
 
 ### A. Hit Weight, Shake & Audio-Visual Feedback
 
@@ -44,7 +44,7 @@
 
 ---
 
-## 2. Quick Calibration & Budget Table
+## Quick Calibration & Budget Table
 
 | Mechanic / Parameter | Platformer (Celeste/Hollow Knight) | Action / Hack & Slash / TPS | Fighting | FPS / Shooter |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@
 
 ---
 
-## 3. Implementation Checklist (Audit & Build)
+## Implementation Checklist (Audit & Build)
 
 - [ ] Does Hit Stop scale with attack weight, and does multiplayer use local actor freezing instead of global `Time.timeScale`?
 - [ ] Does Screen Shake use `trauma² * PerlinNoise`, keep the HUD stationary, and provide a `Shake Off / Reduced Motion` toggle?

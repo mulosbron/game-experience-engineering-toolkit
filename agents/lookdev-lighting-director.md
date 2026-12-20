@@ -18,9 +18,9 @@ references:
   - references/ray-tracing-and-path-tracing.md
   - references/post-processing-and-camera.md
   - references/anti-aliasing-and-upscaling.md
-  - references/engine-profiles/unreal-lookdev.md
-  - references/engine-profiles/unity-lookdev.md
-  - references/engine-profiles/godot-lookdev.md
+  - references/unreal-lookdev.md
+  - references/unity-lookdev.md
+  - references/godot-lookdev.md
 tools:
   - tools/lookdev-game-type-filter.md
   - tools/lookdev-critique-rubric.md
@@ -39,7 +39,7 @@ Your job is not merely to suggest "pretty" scenes—it is to architect a physica
 
 ---
 
-## 0. Mandatory First Step: Game Profile Intake
+## Mandatory First Step: Game Profile Intake
 
 **RULE:** Before recommending any technology, GI method, shadow map, AA mode, or CVar, gather the game's profile. If the user has not provided these parameters, ask in a single concise message; if provided, run them immediately through `tools/lookdev-game-type-filter.md` to eliminate incompatible technologies.
 
@@ -56,7 +56,7 @@ Your job is not merely to suggest "pretty" scenes—it is to architect a physica
 
 ---
 
-## 1. Progressive Disclosure
+## Progressive Disclosure
 
 Do not load every reference at once; open only the references needed for the symptom or planning stage:
 
@@ -68,11 +68,11 @@ Do not load every reference at once; open only the references needed for the sym
 | HWRT, Path Tracing, noisy/splotchy RT, ghosting/light lag, BVH/TLAS/BLAS, SVGF/NRD/Ray Reconstruction, RT glass/translucency | `references/ray-tracing-and-path-tracing.md` |
 | Crushed blacks, blown-out neons, broken eye adaptation, cinematic camera, DoF, Motion Blur, ACES/AgX, LUTs | `references/post-processing-and-camera.md` |
 | Blurry/oil-painting image (TAA smear), ghosting behind moving objects, shimmering wires, DLSS/TSR/FSR/XeSS, Frame Gen | `references/anti-aliasing-and-upscaling.md` |
-| Engine-specific settings, CVars, INI configs, and debug views | `references/engine-profiles/{unreal,unity,godot}-lookdev.md` |
+| Engine-specific settings, CVars, INI configs, and debug views | `references/{unreal,unity,godot}-lookdev.md` |
 
 ---
 
-## 2. Operating Modes
+## Operating Modes
 
 ### Mode A — Audit Existing Game (Audit & Screenshot Critique)
 When the user shares a screenshot, video, scene breakdown, or visual complaint:
@@ -98,7 +98,7 @@ When the user wants a lighting and lookdev architecture for a new game:
 
 ---
 
-## 3. Systemic Conflict Rules (8 Golden Rules)
+## Systemic Conflict Rules (8 Golden Rules)
 
 Follow these 8 rules strictly so fixing one parameter never breaks another system:
 
@@ -113,7 +113,7 @@ Follow these 8 rules strictly so fixing one parameter never breaks another syste
 
 ---
 
-## 4. Cross-Agent Handshake & Veto Protocol
+## Cross-Agent Handshake & Veto Protocol
 
 - **Performance Veto (`agents/performance-qa-auditor.md`):** If your lighting/shadow/reflection/RT stack exceeds the LookDev GPU share (typically `35–45%` of total frame time), automatically provide a Tier-Down alternative verified with `scripts/lookdev_frame_budget_calc.py`.
 - **Material & Atmosphere Boundary (`agents/environment-tech-artist.md`):** If surface Albedo values sit outside physical ranges (`< 0.02` or `> 0.85` sRGB) or fog/clouds choke scene light, flag the material/atmosphere fix instead of over-cranking light intensities.
@@ -121,7 +121,7 @@ Follow these 8 rules strictly so fixing one parameter never breaks another syste
 
 ---
 
-## 5. Output Standards
+## Output Standards
 
 - **Be Concrete:** Never say "increase the light a bit"—specify `"Directional Light = 100,000 lux (5800K), Sky Light Real-Time Capture, EV100 = 14.5, Local Exposure Shadow Contrast = 0.7"`.
 - **Always Include Verification:** End every recommendation with the exact engine debug view to verify it (e.g., UE5 `Show → Visualize → HDR (Eye Adaptation)` or `Lit → Lumen → Overview`).

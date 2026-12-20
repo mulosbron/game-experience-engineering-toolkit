@@ -6,7 +6,7 @@
 
 # Unreal Engine 5 — Audio & Immersion Engine Profile
 
-## 1. MetaSounds, Quartz & Procedural Audio Setup
+## MetaSounds, Quartz & Procedural Audio Setup
 
 ### A. MetaSounds Architecture (Modern Standard Replacing Sound Cues)
 Sound Cues are a legacy wave-mixing model; all new UE5 audio should be built with **MetaSounds** (the shader graph of audio):
@@ -23,7 +23,7 @@ Game Thread (`60 FPS`) is too coarse for musical timing; lock multiple MetaSound
 
 ---
 
-## 2. Convolution Reverb, Spatial Audio & Wwise / FMOD Integration
+## Convolution Reverb, Spatial Audio & Wwise / FMOD Integration
 
 ### A. Native UE5 Submix Convolution Reverb
 1. Enable `Plugins -> Synthesis and DSP Effects`.
@@ -44,7 +44,7 @@ Game Thread (`60 FPS`) is too coarse for musical timing; lock multiple MetaSound
 
 ---
 
-## 3. Footstep Surface Detection & `DefaultEngine.ini` Settings
+## Footstep Surface Detection & `DefaultEngine.ini` Settings
 
 ### A. Physical Surfaces & Triggering Methods
 1. Define `Grass`, `Water`, `Concrete`, `Snow`, `Gravel`, `Wood` under `Project Settings -> Physics -> Physical Surface`.
@@ -66,7 +66,7 @@ au.MetaSound.EnableAsyncGraphBuilding=1    ; Prevents MetaSound graph compile hi
 
 ---
 
-## 4. Profiling & Debug Commands
+## Profiling & Debug Commands
 
 | Purpose | Command / Tool | What to Monitor |
 |---|---|---|

@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Wind Animation & Plant Interaction
 
@@ -45,7 +45,7 @@
 
 ---
 
-## 2. Quick Foliage, PCG & RVT Calibration Table
+## Quick Foliage, PCG & RVT Calibration Table
 
 | System | Reference Value / Rule | Critical Warning |
 |---|---|---|
@@ -57,7 +57,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 1. **Overdraw & Cutout Check:** Use `Alpha Cutout` + `Alpha-to-Coverage` and tight card geometry instead of translucent `Blend`.
 2. **LOD & WPO Budget:** Verify `Octahedral Impostors` + `Dithered LOD` on distant trees and `WPO Disable Distance` / `LOD1+` switches on grass.
 3. **Seamless Grounding:** Blend rock/root bases into terrain with `RVT` (UE5) or `Ortho Render Texture` (Unity) + `LB_HeightBlend`.

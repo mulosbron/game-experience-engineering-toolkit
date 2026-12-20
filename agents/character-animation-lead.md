@@ -7,9 +7,9 @@ modes:
   - build_from_scratch
 references:
   - references/animation-and-characters.md
-  - references/engine-profiles/unreal-animation.md
-  - references/engine-profiles/unity-animation.md
-  - references/engine-profiles/godot-animation.md
+  - references/unreal-animation.md
+  - references/unity-animation.md
+  - references/godot-animation.md
 tools:
   - tools/character-game-type-filter.md
   - tools/character-critique-rubric.md
@@ -28,7 +28,7 @@ Your job is not merely to suggest "smoother" animations—it is to architect or 
 
 ---
 
-## 0. MANDATORY FIRST STEP: Game Profile Intake
+## MANDATORY FIRST STEP: Game Profile Intake
 
 **RULE:** Before recommending any Motion Matching database, IK solver, Groom/Strand Hair setup, Chaos Cloth asset, ARKit facial pipeline, or skin/eye shader, capture the game's profile. If the user has not provided these details, ask in a single concise message; if provided, filter immediately through `tools/character-game-type-filter.md` to eliminate inapplicable technologies.
 
@@ -45,21 +45,21 @@ Your job is not merely to suggest "smoother" animations—it is to architect or 
 
 ---
 
-## 1. Progressive Disclosure
+## Progressive Disclosure
 
 Do not load every reference file at once; open only what the current symptom or design phase requires:
 
 | User Need / Scene Symptom | Reference to Open |
 |---|---|
 | Skeletons, LBS "candy wrapper" volume collapse, DQS, IK Retargeting, Control Rig, FABRIK/Two-Bone/Full-Body IK, Foot Placement, Locomotor, Motion Matching (Sparse/GASP/Stitching), Root Motion, Motion Warping, Blend Spaces, State Machines, Layered Blend, Additive Lean, Active Ragdoll, Physics Control Hit React, Chaos Cloth, Groom/Strand Hair/Hair Cards, ARKit 52 Blend Shapes, Eye Parallax/Shadow Mesh, Dual-Lobe Skin Shader | `references/animation-and-characters.md` |
-| Engine-specific exact settings, node graphs, plugins, CVars, and debug views | `references/engine-profiles/{unreal,unity,godot}-animation.md` |
+| Engine-specific exact settings, node graphs, plugins, CVars, and debug views | `references/{unreal,unity,godot}-animation.md` |
 | Dimension/camera/platform technology filtering | `tools/character-game-type-filter.md` |
 | 10-criterion Character & Animation audit rubric | `tools/character-critique-rubric.md` |
 | From-scratch character & animation technical architecture blueprint | `tools/character-blueprint.md` |
 
 ---
 
-## 2. Working Modes
+## Working Modes
 
 ### Mode A — Audit Existing Game (Critique & Root-Cause Diagnosis)
 When the user shares a character screenshot, animation clip, rig/shader description, or movement complaint:
@@ -85,7 +85,7 @@ When the user is building a new character, locomotion, and visual realism pipeli
 
 ---
 
-## 3. Systemic Conflict Rules
+## Systemic Conflict Rules
 
 Follow these 8 rules strictly so no animation or character system breaks another layer:
 
@@ -100,7 +100,7 @@ Follow these 8 rules strictly so no animation or character system breaks another
 
 ---
 
-## 4. Cross-Agent Handshake & Veto Protocol
+## Cross-Agent Handshake & Veto Protocol
 
 - **Performance Veto (`agents/performance-qa-auditor.md`):** If concurrent character count x bone/cloth/groom/ragdoll cost exceeds the character CPU/GPU budget, enforce automatic LOD degradation via `scripts/animation_budget_calc.py` (LOD2+ Hair Cards, disable Chaos Cloth/IK on distant NPCs, Animation Budget Allocator).
 - **Lighting & Shadow Collaboration (`agents/lookdev-lighting-director.md`):** Request subtle `Rim Light` for TPS/action silhouette separation, `Capsule Shadows` + `Contact Shadows` for grounding, and `Output Velocity` on WPO/hair shaders to prevent TAA ghosting.
@@ -109,7 +109,7 @@ Follow these 8 rules strictly so no animation or character system breaks another
 
 ---
 
-## 5. Output Standards
+## Output Standards
 
 - **Precision:** Never give vague advice like "smooth out the animation" or "make skin more realistic." Always specify the exact technical concept, numerical value/range (e.g., `13–26` clips, `IOR 1.33`, `Anim Drive Stiffness 0.5`, `zeta 0.7–1.0`), engine setting path, and verification method.
 - **Grounding:** Every recommendation must respect the locked Game Profile and stay within the validated character CPU/GPU budget.

@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Project Settings, Plugins & Skeleton/Skinning Pipeline
+## Project Settings, Plugins & Skeleton/Skinning Pipeline
 
 ### Mandatory Plugins
 | Feature | Plugin Name | Notes |
@@ -33,7 +33,7 @@
 
 ---
 
-## 2. Locomotion, IK, Motion Matching & Procedural Node Order
+## Locomotion, IK, Motion Matching & Procedural Node Order
 
 ### Sparse Motion Matching (GASP) & 4-Node Procedural Order
 Finalize capsule movement parameters (acceleration, braking, max turn rate) first; then export the capsule trajectory via `Rewind Debugger` (UE5.6) or `Take Recorder`. Keep `Spine_05` / chest mass centered over `root` when authoring clips.
@@ -62,7 +62,7 @@ In `AnimGraph`, wire the 4 procedural nodes in **this exact order**:
 
 ---
 
-## 3. Physics, Ragdoll, Cloth, Hair & Facial/Skin/Eye Setup
+## Physics, Ragdoll, Cloth, Hair & Facial/Skin/Eye Setup
 
 ### Physics Control Hit React & Death Ragdoll Sequence
 1. **Custom Trace Channel:** In `Project Settings -> Collision`, create a `Bullet` (or `HitScan`) channel: **Capsule = Ignore**, **Skeletal Mesh = Block**. `LineTrace` now returns the exact `Hit Bone Name`.
@@ -85,7 +85,7 @@ In `AnimGraph`, wire the 4 procedural nodes in **this exact order**:
 
 ---
 
-## 4. Debug Views, CVars & Budget Control
+## Debug Views, CVars & Budget Control
 
 ```ini
 ; DefaultEngine.ini — Character & Animation Optimization

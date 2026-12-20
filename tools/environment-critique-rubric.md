@@ -6,7 +6,7 @@ Used by `agents/environment-tech-artist.md` in **Mode A (Audit Existing Game)** 
 
 ---
 
-## 1. 10-Point Environment & Tech Art Rubric (0–10 per Criterion)
+## Environment and Tech Art Rubric (10 Criteria, 0 to 10 Each)
 
 | # | Criterion | 0–3 (Critical Defect) | 4–6 (Mediocre / Artificial) | 7–10 (Production Quality) | Reference |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Used by `agents/environment-tech-artist.md` in **Mode A (Audit Existing Game)** 
 
 ---
 
-## 2. Standard Audit Output Template
+## Standard Audit Output Template
 
 ```markdown
 ### Game Profile Summary
@@ -52,7 +52,7 @@ Used by `agents/environment-tech-artist.md` in **Mode A (Audit Existing Game)** 
 
 ---
 
-## 3. Instant Red Flags (Catch Immediately)
+## Instant Red Flags (Catch Immediately)
 - Night sky stays artificially bright blue → `Fog Inscattering Color` and `Directional Inscattering Color` in `ExponentialHeightFog` are not **BLACK (`0,0,0`)**!
 - Normal / Roughness / Mask maps shade weirdly → **`sRGB = False` (Linear)** forgotten or DirectX/OpenGL green channel inverted!
 - Concrete/metal corners tear open under Nanite Tessellation → Missing **Weighted Normals**!

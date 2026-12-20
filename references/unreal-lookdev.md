@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Lighting & Global Illumination (Lumen / MegaLights / PBL)
+## Lighting & Global Illumination (Lumen / MegaLights / PBL)
 
 - **Project Settings (`Project Settings → Rendering`):**
   - `Dynamic Global Illumination Method`: `Lumen` (fully dynamic 3D) or `None` (Baked Lightmass / 2D / VR Forward).
@@ -21,7 +21,7 @@
 
 ---
 
-## 2. Shadows & Ambient Occlusion (VSM / Contact / Capsule / AO)
+## Shadows & Ambient Occlusion (VSM / Contact / Capsule / AO)
 
 - **Virtual Shadow Maps (VSM) Tuning CVars & `DefaultEngine.ini`:**
   ```ini
@@ -40,7 +40,7 @@
 
 ---
 
-## 3. Reflections & Ray Tracing
+## Reflections & Ray Tracing
 
 - **Hybrid Reflection CVars:**
   - `r.Lumen.Reflections.MaxRoughnessToTrace 0.3` *(0.2–0.4 range; avoids wasting rays on matte surfaces)*
@@ -53,7 +53,7 @@
 
 ---
 
-## 4. Post-Processing, Camera & Anti-Aliasing (TSR / TAA / DLSS)
+## Post-Processing, Camera & Anti-Aliasing (TSR / TAA / DLSS)
 
 - **Post Process Volume (`Infinite Extent = True`):**
   - `Exposure`: `Metering Mode = Auto Exposure Histogram`, calibrate with `Exposure Compensation = 0`.

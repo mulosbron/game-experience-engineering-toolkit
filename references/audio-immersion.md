@@ -6,7 +6,7 @@
 
 # Audio & Immersion — Technical Diagnostics & Implementation Reference
 
-## 1. Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
+## Diagnostic & Intervention Matrix (Symptom -> Technical Concept -> Agent Intervention)
 
 ### A. Spatial Audio & Binaural Perception (Spatial Audio & HRTF)
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 2. Quick Calibration & Budget Table
+## Quick Calibration & Budget Table
 
 | Parameter / System | 2D / Mobile / Switch | Mid PC / Console (60 FPS) | High-End PC / AAA | Critical Warning |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@
 
 ---
 
-## 3. Implementation Checklist (Audit & Build)
+## Implementation Checklist (Audit & Build)
 
 - [ ] Are `Dialogue / SFX / Ambience / Music / UI` buses, VCAs, and dialogue/explosion auto-ducking wired under `Master Bus`?
 - [ ] Are HRTF/Binaural spatialization, `Natural Sound` attenuation, and Air Absorption enabled on 3D/VR projects?

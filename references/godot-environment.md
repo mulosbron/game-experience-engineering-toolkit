@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Material, PBR & Texture Import Rules
+## Material, PBR & Texture Import Rules
 
 - **Import Settings:**
   - `Albedo`: `sRGB` ON; `Normal`, `Roughness`, `Metallic`, `AO`, `Height`, and masks **Linear** (`Compress/Mode`: `VRAM Compressed` on PC, `ASTC/ETC2` on mobile).
@@ -21,7 +21,7 @@
 
 ---
 
-## 2. Sky Shader, Atmosphere & Fog
+## Sky Shader, Atmosphere & Fog
 
 - **Custom Sky Shader (`shader_type sky;`):**
   - Built-in inputs: **`EYEDIR`**, **`LIGHT0_ENERGY`**, **`LIGHT0_DIRECTION`**, **`SKY_COORDS`**, **`TIME`**.
@@ -33,7 +33,7 @@
 
 ---
 
-## 3. Water, Foliage & Wind
+## Water, Foliage & Wind
 
 - **Water Shader (Spatial Shader):**
   - Sample `uniform sampler2D depth_texture : hint_depth_texture;` and `hint_screen_texture` for `Depth Fade` (`~25–30 cm`), `Depth-Based Water Color`, and refraction (`IOR 1.333`).
@@ -45,7 +45,7 @@
 
 ---
 
-## 4. Geometry, Culling & World Building
+## Geometry, Culling & World Building
 
 - **Automatic LODs:** Enable `Meshes → Generate LODs = True` on `.glb/.gltf` imports for automatic Mesh Simplification.
 - **Culling:**

@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Shadow Maps & Soft Filtering
 
@@ -44,7 +44,7 @@
 
 ---
 
-## 2. Shadow & AO Decision Matrix (Cost vs. Quality)
+## Shadow & AO Decision Matrix (Cost vs. Quality)
 
 | System | Estimated Cost (1080p–1440p) | Strengths | Weaknesses / Watch-Outs |
 |---|---|---|---|

@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Project & Renderer Settings (`project.godot`)
+## Project & Renderer Settings (`project.godot`)
 
 ```ini
 [rendering]
@@ -40,7 +40,7 @@ window/vsync/vsync_mode=0
 
 ---
 
-## 2. Profiling Commands & Runtime Metrics
+## Profiling Commands & Runtime Metrics
 
 ```gdscript
 # Read runtime performance monitors (Standalone / Exported build)
@@ -61,7 +61,7 @@ func _process(_delta: float) -> void:
 
 ---
 
-## 3. Debug Views & Profiling Tools
+## Debug Views & Profiling Tools
 
 | Tool / View | Location | What to Look For |
 |---|---|---|
@@ -73,7 +73,7 @@ func _process(_delta: float) -> void:
 
 ---
 
-## 4. Godot 4-Specific Veto Traps
+## Godot 4-Specific Veto Traps
 
 1. **Thousands of Individual `Node3D / MeshInstance3D` Nodes:** SceneTree transform overhead saturates CPU; switch to `MultiMeshInstance3D` or direct `RenderingServer` calls.
 2. **Heavy GDScript `_process` Loops / Allocations:** Per-frame `Array`/`Dictionary` allocations across thousands of nodes spike the Game Thread; move hot loops to `MultiMesh`, C#, or GDExtension.

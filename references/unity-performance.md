@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Project & Render Pipeline Settings (URP / HDRP)
+## Project & Render Pipeline Settings (URP / HDRP)
 
 ### Universal Render Pipeline (URP) — Core Settings
 - **SRP Batcher:** `URP Asset → Advanced → SRP Batcher = ON` (Mandatory; 2,000 uniquely shaded cubes dropped `>4,000 SetPass → 49`).
@@ -26,7 +26,7 @@
 
 ---
 
-## 2. Profiling Commands & Code Markers
+## Profiling Commands & Code Markers
 
 ```csharp
 // Explicit CPU & GPU markers for Unity Profiler, Frame Debugger, and RenderDoc
@@ -51,7 +51,7 @@ using (new ProfilingScope(cmd, new ProfilingSampler("Custom_VRS_OverlayPass")))
 
 ---
 
-## 3. Debug Views & Profiling Tools
+## Debug Views & Profiling Tools
 
 | Tool / View | Location | What to Look For |
 |---|---|---|
@@ -63,7 +63,7 @@ using (new ProfilingScope(cmd, new ProfilingSampler("Custom_VRS_OverlayPass")))
 
 ---
 
-## 4. Unity-Specific Veto Traps
+## Unity-Specific Veto Traps
 
 1. **Emission / Detail Map Keyword Fragmentation:** Leaving `EMISSION` enabled on half of otherwise identical props splits SRP Batcher / GPU Instancing batches in two.
 2. **Per-Frame `GC.Alloc` (LINQ / `GetComponent` / Boxing):** Enforce `0 B GC.Alloc` inside `Update()`; GC pauses destroy 1% Low frame times.

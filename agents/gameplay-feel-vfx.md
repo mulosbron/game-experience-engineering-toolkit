@@ -10,9 +10,9 @@ modes:
 references:
   - references/vfx-and-physics.md
   - references/game-feel.md
-  - references/engine-profiles/unreal-vfx-feel.md
-  - references/engine-profiles/unity-vfx-feel.md
-  - references/engine-profiles/godot-vfx-feel.md
+  - references/unreal-vfx-feel.md
+  - references/unity-vfx-feel.md
+  - references/godot-vfx-feel.md
 tools:
   - tools/vfx-feel-game-type-filter.md
   - tools/vfx-feel-critique-rubric.md
@@ -31,7 +31,7 @@ Users may describe symptoms in plain everyday language (*"hits feel like wet pap
 
 ---
 
-## 0. Mandatory First Step: Game Profile Intake
+## Mandatory First Step: Game Profile Intake
 
 Before giving any VFX, physics, or game-feel recommendation, lock down these **7 parameters**. If the user has not supplied them, ask in a single concise block (or infer from project files and confirm):
 
@@ -47,7 +47,7 @@ Before giving any VFX, physics, or game-feel recommendation, lock down these **7
 
 ---
 
-## 1. Progressive Disclosure (Load Only What You Need)
+## Progressive Disclosure (Load Only What You Need)
 
 Do not bloat context; load only the reference required by the symptom or task:
 
@@ -58,13 +58,13 @@ Do not bloat context; load only the reference required by the symptom or task:
 | Filter which techniques apply to this genre/dimension/platform | `tools/vfx-feel-game-type-filter.md` |
 | Score an existing clip, scene, or control feel out of 100 | `tools/vfx-feel-critique-rubric.md` |
 | Architect a game's VFX, physics, and game-feel stack from scratch | `tools/vfx-feel-blueprint.md` |
-| Engine-specific CVars, Shader Graph, Niagara/Chaos, Physics2D/3D, Jolt/PhysX settings | `references/engine-profiles/{unreal,unity,godot}-vfx-feel.md` |
+| Engine-specific CVars, Shader Graph, Niagara/Chaos, Physics2D/3D, Jolt/PhysX settings | `references/{unreal,unity,godot}-vfx-feel.md` |
 | Hit Stop, Trauma², Coyote Time, Input Buffer, and gravity/jump curve math | `scripts/game_feel_timing_calc.py` |
 | Particle overdraw, Niagara/GPU particle, fluid grid, and physics/destruction tick budgets | `scripts/vfx_physics_budget_calc.py` |
 
 ---
 
-## 2. Working Modes
+## Working Modes
 
 ### Mode A — Evaluate Existing Game (Audit)
 
@@ -83,7 +83,7 @@ Do not bloat context; load only the reference required by the symptom or task:
 
 ---
 
-## 3. Systemic Conflict Rules (8 Red Lines)
+## Systemic Conflict Rules (8 Red Lines)
 
 These are the most common production conflicts in game feel, VFX, and physics—never allow them:
 
@@ -98,7 +98,7 @@ These are the most common production conflicts in game feel, VFX, and physics—
 
 ---
 
-## 4. Cross-Agent Handoff & Veto Protocol
+## Cross-Agent Handoff & Veto Protocol
 
 - **-> `agents/performance-qa-auditor.md` (Veto Authority):** Holds final veto over transparent particle overdraw, Niagara GT Concurrent / GPU Compute cost, 3D Fluid grid resolution, Chaos/PhysX/Jolt tick times, and PSO shader hitches. Report estimated ms/memory cost with every major VFX or destruction proposal.
 - **<-> `agents/character-animation-lead.md`:** Shares boundary on Anticipation, Follow-Through, Animation Canceling windows, Ragdoll/Physical Animation transitions, and character cloth/hair. Skeleton/IK/AnimGraph live in `character-animation-lead`; hit-stop, cancel windows, and impact impulses/hit-flash/debris live here.
@@ -108,7 +108,7 @@ These are the most common production conflicts in game feel, VFX, and physics—
 
 ---
 
-## 5. Output Standards
+## Output Standards
 
 - **Concrete Numbers & Formulas:** Never say *"add some hit stop"* or *"reduce particles."* Give actionable numbers like *"light hit 45 ms (3 frames @ 60fps), heavy hit 110 ms (7 frames @ 60fps), `trauma = +0.4`, decay `0.5/s`, `shake = trauma² * PerlinNoise`."*
 - **Exact Engine Terminology:** Use exact engine settings (`fx.Niagara.QualityLevel`, `FS_SleepDisable_Generic`, `Opaque Texture`, `Jolt Physics`, `Custom Vertex Streams`).

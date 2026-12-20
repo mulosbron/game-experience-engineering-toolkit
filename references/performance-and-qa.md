@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Frame Budget & GPU Profiling (Bottleneck Isolation)
 
@@ -63,7 +63,7 @@
 
 ---
 
-## 2. Quick Calibration & Budget Tables
+## Quick Calibration & Budget Tables
 
 | Target FPS | Total Frame Budget | Recommended CPU (Game + Render) Cap | Recommended GPU Cap | 1% Low Acceptance Floor | Safe Transparent Overdraw Cap |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 
 - [ ] **Measurement Hygiene:** All profiling captured in a **Standalone / Packaged Development** build with `VSync=0` and frame-rate smoothing disabled.
 - [ ] **Bottleneck Isolation:** `Game`, `Draw/Render`, `RHI`, and `GPU` (`Busy / Wait / Idle`) separated; slowest parallel thread targeted first.

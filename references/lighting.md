@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Global Illumination (GI) & Indirect Lighting Architectures
 
@@ -57,7 +57,7 @@
 
 ---
 
-## 2. Quick Physical Lighting & Kelvin Calibration Table
+## Quick Physical Lighting & Kelvin Calibration Table
 
 *(Run `scripts/pbl_exposure_calc.py` for automated exposure calculations.)*
 
@@ -73,7 +73,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 
 1. **Middle Gray Calibration:** Place an `18% Middle Gray` (`0.18` linear) calibration sphere in the scene; verify physical exposure balance with `Exposure Compensation = 0`.
 2. **MegaLights / Many-Light Hygiene:** Keep `Attenuation Radius` tight; even with UE 5.8+ IES and Light Channel support, keep the primary sun on VSM.

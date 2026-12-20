@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Physical Sky & Atmospheric Scattering
 
@@ -56,7 +56,7 @@
 
 ---
 
-## 2. Quick Atmosphere & Froxel Fog Calibration Table
+## Quick Atmosphere & Froxel Fog Calibration Table
 
 | Parameter / System | Recommended Baseline | Critical Warning |
 |---|---|---|
@@ -68,7 +68,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 1. **Night Sky Test:** Drop the sun below the horizon and verify `ExponentialHeightFog` inscattering colors are `(0,0,0)` so the night sky never glows bright blue.
 2. **Banding & Budget:** Lock `r.VolumetricFog.GridPixelSize` to target FPS (`8` High / `12–16` Perf).
 3. **Centralized Sync:** Confirm wind (`MPC_Wind`) and weather (`MPC_Weather`) share single sources of truth and rain never leaks indoors.

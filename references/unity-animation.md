@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Project Settings, Packages & Skeleton/Retargeting Pipeline
+## Project Settings, Packages & Skeleton/Retargeting Pipeline
 
 ### Required Packages (Package Manager)
 | Feature | Package Name | Notes |
@@ -28,7 +28,7 @@
 
 ---
 
-## 2. Locomotion, IK, Blend Trees & Procedural Layers
+## Locomotion, IK, Blend Trees & Procedural Layers
 
 ### Animator Controller, Blend Trees & Upper/Lower Body Split
 - **1D / 2D Blend Trees:** Always place `Walk (0.35)` and `Jog (0.7)` thresholds between `Idle (0)` and `Run (1)`; blending directly from `Idle -> Run` produces unnatural wading motion. For strafing TPS, use `2D Freeform Directional` (`MoveX`, `MoveY`).
@@ -44,7 +44,7 @@ Attach `RigBuilder` to the character and keep `Rig Layers` evaluation order dete
 
 ---
 
-## 3. Physics, Ragdoll, Cloth, Hair & Facial/Skin/Eye Setup
+## Physics, Ragdoll, Cloth, Hair & Facial/Skin/Eye Setup
 
 ### Hit React & Ragdoll Transition
 - **Hitbox Detection:** Keep the main `CharacterController` / `CapsuleCollider` on a dedicated layer (`PlayerCapsule`) and bone-attached ragdoll colliders on `Hitbox`. Raycast weapons/melee exclusively against `Hitbox` to retrieve the exact struck bone `Transform`.
@@ -62,7 +62,7 @@ Attach `RigBuilder` to the character and keep `Rig Layers` evaluation order dete
 
 ---
 
-## 4. Debug Views, Profiling & Budget Control
+## Debug Views, Profiling & Budget Control
 
 ### Unity Profiler & Runtime Optimization Settings
 | Setting / Tool | Purpose |

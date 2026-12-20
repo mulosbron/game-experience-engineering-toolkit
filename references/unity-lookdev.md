@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Pipeline Selection & Lighting
+## Pipeline Selection & Lighting
 
 - **URP (Universal Render Pipeline):**
   - Default for 2D, 2.5D, Mobile, VR, and Mid-Range 3D.
@@ -18,7 +18,7 @@
 
 ---
 
-## 2. Shadows & Ambient Occlusion
+## Shadows & Ambient Occlusion
 
 - **URP:**
   - `URP Asset → Shadows`: `Cascade Count = 3–4` (3D) or `1–2` (Mobile/2.5D), `Soft Shadows = PCF`.
@@ -31,7 +31,7 @@
 
 ---
 
-## 3. Reflections
+## Reflections
 
 - **Reflection Probes (URP & HDRP):**
   - Enable **Box Projection** for accurate indoor parallax (in HDRP, fit a `Proxy Volume` cleanly to room bounds and enable **`Distance-Based Roughness`**).
@@ -43,7 +43,7 @@
 
 ---
 
-## 4. Post-Processing, Camera & Anti-Aliasing
+## Post-Processing, Camera & Anti-Aliasing
 
 - **Volume Profile (HDRP & URP):**
   - `Tonemapping`: **`ACES`** (cinematic) or **`Neutral`** (stylized / color accuracy).

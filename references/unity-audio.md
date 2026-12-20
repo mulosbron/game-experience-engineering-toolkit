@@ -6,7 +6,7 @@
 
 # Unity — Audio & Immersion Engine Profile
 
-## 1. Spatial Audio, HRTF (Steam Audio / Resonance) & AudioMixer Setup
+## Spatial Audio, HRTF (Steam Audio / Resonance) & AudioMixer Setup
 
 ### A. Native Unity AudioSource & AudioMixer Baseline
 - **Project Settings -> Audio:**
@@ -24,7 +24,7 @@
 
 ---
 
-## 2. Occlusion / Obstruction, Wwise & FMOD Studio Integration
+## Occlusion / Obstruction, Wwise & FMOD Studio Integration
 
 ### A. Unity + Wwise Raycast Occlusion (Object-Scoped RTPC)
 Cujo Sound / industry pattern:
@@ -46,7 +46,7 @@ Cujo Sound / industry pattern:
 
 ---
 
-## 3. Procedural Audio, Codecs & Footstep Surface Detection
+## Procedural Audio, Codecs & Footstep Surface Detection
 
 ### A. Procedural Audio & DSP Thread Warning
 - Unity's C# `OnAudioFilterRead(float[] data, int channels)` runs on the audio thread, but lacks sample-accurate sync with the Game Thread (causing drift/jitter in rhythmic synthesis).
@@ -65,7 +65,7 @@ Cujo Sound / industry pattern:
 
 ---
 
-## 4. Profiling & Debug Tools
+## Profiling & Debug Tools
 
 | Purpose | Tool / Menu | What to Monitor |
 |---|---|---|

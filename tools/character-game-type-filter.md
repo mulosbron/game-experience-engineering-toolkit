@@ -10,7 +10,7 @@
 
 ---
 
-## 1. Dimension Matrix
+## Dimension Matrix
 
 | Technology / Technique | 2D (Sprite / 2D Skeletal) | 2.5D (3D Character + 2D Plane) | 3D (Full 3D World) |
 |---|---|---|---|
@@ -34,7 +34,7 @@
 
 ---
 
-## 2. Camera & Genre Matrix
+## Camera & Genre Matrix
 
 | Technology / Technique | FPS | TPS (Action / Adventure) | Top-Down / Isometric | Platformer | VR | Fighting / Hack & Slash |
 |---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@
 
 ---
 
-## 3. Platform & Hardware Budget Matrix
+## Platform & Hardware Budget Matrix
 
 | Technology / Technique | High-End PC (RTX 4070+) | PS5 / Xbox Series X | Mid PC / Handheld (Steam Deck / Switch 2) | Mobile (iOS / Android) |
 |---|---|---|---|---|

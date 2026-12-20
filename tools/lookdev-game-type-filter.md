@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Dimension Matrix (LookDev & Lighting)
+## Dimension Matrix (LookDev & Lighting)
 
 | Technology / Category | 2D (Hollow Knight, Celeste, Stardew) | 2.5D (Inside, Ori, Octopath, Diablo) | 3D (AAA / Indie 3D) |
 |---|---|---|---|
@@ -31,7 +31,7 @@
 
 ---
 
-## 2. Camera & Genre Modifiers
+## Camera & Genre Modifiers
 
 | Camera / Genre | Priority LookDev Focus | Avoid |
 |---|---|---|
@@ -44,7 +44,7 @@
 
 ---
 
-## 3. Platform & Performance Tier Filter
+## Platform & Performance Tier Filter
 
 | Target Platform | Default GI | Default Shadows | Default Reflections | Default AA / Upscaling |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 1. Project Profile & Constraints (Mandatory Start)
+## Project Profile & Constraints (Mandatory Start)
 
 - **Game Name / Concept:** `[Project name]`
 - **Dimension:** `[2D / 2.5D / 3D]`
@@ -16,7 +16,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 2. Lighting & Global Illumination Architecture (`references/lighting.md`)
+## Lighting & Global Illumination Architecture (`references/lighting.md`)
 
 - **GI Method:** `[Baked Lightmaps + Light Probes / DDGI / Lumen SWRT / Lumen HWRT / SSGI / None (2D)]`
 - **Direct Lighting:** `[Directional + Clustered Forward / Deferred / MegaLights (local lights only)]`
@@ -30,7 +30,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 3. Shadow & Ambient Occlusion Layer (`references/shadows-and-occlusion.md`)
+## Shadow & Ambient Occlusion Layer (`references/shadows-and-occlusion.md`)
 
 - **Primary Shadow System:** `[VSM / CSM (X cascades, Y resolution) / Distance Field Shadows / 2D Drop Shadow]`
 - **Filtering & Contact:** `[SMRT / PCSS / PCF]` + `Contact Shadows (Length: X)` + `Capsule Shadows (Characters: ON/OFF)`
@@ -39,7 +39,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 4. Hybrid Reflection Stack (`references/reflections.md`)
+## Hybrid Reflection Stack (`references/reflections.md`)
 
 | Layer | Technology | Scope & Roughness Limit | Estimated Cost |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 5. Ray Tracing / Path Tracing Policy (`references/ray-tracing-and-path-tracing.md`)
+## Ray Tracing / Path Tracing Policy (`references/ray-tracing-and-path-tracing.md`)
 
 - **Status:** `[OFF / Optional High-End Preset / Default HWRT]`
 - **Active Features (if ON):** `[RT Shadows / RT Reflections / RTGI / RT Translucency / Path Tracing]`
@@ -59,7 +59,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 6. Post-Processing, Tonemapping & Camera (`references/post-processing-and-camera.md`)
+## Post-Processing, Tonemapping & Camera (`references/post-processing-and-camera.md`)
 
 - **Render Target:** `16-bit Float HDR (RGBA16F)`
 - **Tone Mapper:** `[ACES (Cinematic/Standard) / AgX (Intense neon, fire, stylized hue preservation)]`
@@ -74,7 +74,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 7. Anti-Aliasing & Upscaling Strategy (`references/anti-aliasing-and-upscaling.md`)
+## Anti-Aliasing & Upscaling Strategy (`references/anti-aliasing-and-upscaling.md`)
 
 - **Primary AA:** `[TSR / DLAA / 4× MSAA (Forward+/VR) / SMAA / OFF (Pixel Art)]`
 - **Upscaling Support:** `[DLSS (CNN/Transformer) / TSR / FSR / XeSS]`
@@ -84,7 +84,7 @@ Used by `agents/lookdev-lighting-director.md` in **Mode B (Build from Scratch)**
 
 ---
 
-## 8. Engine Startup Checklist & Verification
-1. Apply baseline project settings and CVars from `references/engine-profiles/{engine}-lookdev.md`.
+## Engine Startup Checklist & Verification
+1. Apply baseline project settings and CVars from `references/{engine}-lookdev.md`.
 2. Place an `18% Middle Gray` sphere, Chrome/Roughness ramp, and Macbeth Color Checker in a neutral calibration map to verify PBL + EV100.
 3. Submit `scripts/lookdev_frame_budget_calc.py` output to `agents/performance-qa-auditor.md` for budget sign-off.

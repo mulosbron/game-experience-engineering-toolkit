@@ -6,7 +6,7 @@
 
 # Godot 4 — VFX, Physics & Game Feel Engine Profile
 
-## 1. Particle Systems, Flipbooks & Soft Particles Setup
+## Particle Systems, Flipbooks & Soft Particles Setup
 
 ### A. GPUParticles vs. CPUParticles & Shader Warm-Up
 - **Dense 3D/2D Effects:** Use `GPUParticles3D` / `GPUParticles2D` (`ParticleProcessMaterial`) with `one_shot = true`, `explosiveness = 0.85–1.0` for explosions/impacts.
@@ -21,7 +21,7 @@
 
 ---
 
-## 2. Jolt Physics, Destruction (Model Swapping) & Raycast Vehicles
+## Jolt Physics, Destruction (Model Swapping) & Raycast Vehicles
 
 ### A. Switching to Jolt Physics (Mandatory for 3D Destruction & Stability)
 Godot's default GodotPhysics3D can collapse to 2 FPS under heavy fracture/debris loads:
@@ -43,7 +43,7 @@ For predictable handling over `VehicleBody3D`, use `RigidBody3D` + 4 `RayCast3D`
 
 ---
 
-## 3. Game Feel Setup (Hit Stop, Camera, Controls, Tweens & Haptics)
+## Game Feel Setup (Hit Stop, Camera, Controls, Tweens & Haptics)
 
 | Game Feel System | Godot 4 Implementation Details |
 |---|---|
@@ -56,7 +56,7 @@ For predictable handling over `VehicleBody3D`, use `RigidBody3D` + 4 `RayCast3D`
 
 ---
 
-## 4. Profiling & Debug Tools
+## Profiling & Debug Tools
 
 | Purpose | Tool / Menu | What to Monitor |
 |---|---|---|

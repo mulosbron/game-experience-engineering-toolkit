@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. PBR Fundamentals, BRDF & Energy Conservation
 
@@ -94,7 +94,7 @@
 
 ---
 
-## 2. Quick Calibration & Shading Model Table
+## Quick Calibration & Shading Model Table
 
 | Parameter / Topic | Correct Value / Rule | Critical Warning |
 |---|---|---|
@@ -107,7 +107,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 1. **Color Space Verification:** Audit `Buffer Visualization` for physical BaseColor (`0.02–0.85` sRGB) and Roughness contrast; confirm all technical maps are Linear (`sRGB=False`).
 2. **Normal Handedness & Blending:** Confirm DirectX (`-Y`) vs OpenGL (`+Y`) green channels and RNM blending on Detail Normals.
 3. **Nanite Tessellation Safety:** Enforce **Weighted Normals** on hard architectural corners using Micro-Displacement/Tessellation.

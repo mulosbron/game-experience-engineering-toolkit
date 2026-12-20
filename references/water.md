@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
+## Diagnosis & Intervention Matrix (Symptom → Technical Concept → Agent Intervention)
 
 ### A. Wave Simulation & Motion
 
@@ -43,7 +43,7 @@
 
 ---
 
-## 2. Quick Water Simulation & Optics Calibration Table
+## Quick Water Simulation & Optics Calibration Table
 
 | Parameter / System | Reference Value / Rule | Critical Warning |
 |---|---|---|
@@ -56,7 +56,7 @@
 
 ---
 
-## 3. Execution Checklist (Audit & Build)
+## Execution Checklist (Audit & Build)
 1. **Shader Complexity Check:** Confirm water uses `Single Layer Water` (or an optimized spatial shader) rather than heavy standard Translucent.
 2. **Shoreline & Wetness:** No shoreline is complete without `~25–30 cm` Depth Fade + wet rock/pier bands (`BaseColor ×0.5`, `Smoothness=1`).
 3. **Underwater Transition:** Submerging the camera must automatically activate `Underwater Fog` and world-space triplanar `Caustics`.
