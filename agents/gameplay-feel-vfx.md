@@ -13,6 +13,49 @@ references:
   - references/unreal-vfx-feel.md
   - references/unity-vfx-feel.md
   - references/godot-vfx-feel.md
+  - references/game-feel-audit.md
+  - references/hit-feedback.md
+  - references/hit-feedback-engine-adapters.md
+  - references/hit-feedback-integrator.md
+  - references/hit-feedback-pitfalls-checklist.md
+  - references/hit-feedback-spec.md
+  - references/hit-feedback-tester.md
+  - references/hit-feedback-tuner.md
+  - references/platformer-jump-feel.md
+  - references/platformer-jump-feel-celeste-numbers.md
+  - references/platformer-jump-feel-jump-arc-tuning.md
+  - references/platformer-jump-feel-jump-forgiveness-windows.md
+  - references/platformer-jump-feel-jump-geometry-corrections.md
+  - references/platformer-jump-feel-jump-juice-squash-dust.md
+  - references/platformer-jump-feel-pitfalls-checklist.md
+  - references/platformer-jump-feel-pseudocode-and-engines.md
+  - references/platformer-jump-feel-verification-spec.md
+  - references/platformer-forgiveness.md
+  - references/platformer-forgiveness-algorithm-and-pitfalls.md
+  - references/platformer-forgiveness-engine-mapping.md
+  - references/platformer-forgiveness-guide.md
+  - references/platformer-forgiveness-qa-audit.md
+  - references/invincibility-frames-2d.md
+  - references/invincibility-frames-2d-architecture-and-pitfalls.md
+  - references/invincibility-frames-2d-godot.md
+  - references/invincibility-frames-2d-looks-catalog.md
+  - references/invincibility-frames-2d-unity.md
+  - references/invincibility-frames-2d-verification-checklist.md
+  - references/camera-follow-2d.md
+  - references/camera-follow-2d-custom-engine-pseudocode.md
+  - references/camera-follow-2d-godot-guide.md
+  - references/camera-follow-2d-guide.md
+  - references/camera-follow-2d-math-and-tuning.md
+  - references/camera-follow-2d-pitfalls-and-edge-cases.md
+  - references/camera-follow-2d-unity-cinemachine-guide.md
+  - references/game-health-bar.md
+  - references/game-health-bar-engine-patterns.md
+  - references/game-health-bar-godot-health-bar.md
+  - references/game-health-bar-math-and-timings.md
+  - references/game-enemy-death-effects.md
+  - references/game-enemy-death-effects-godot-implementation.md
+  - references/game-enemy-death-effects-multi-engine-guide.md
+  - references/game-enemy-death-effects-timing-and-math.md
 tools:
   - tools/vfx-feel-game-type-filter.md
   - tools/vfx-feel-critique-rubric.md
@@ -20,6 +63,39 @@ tools:
 scripts:
   - scripts/game_feel_timing_calc.py
   - scripts/vfx_physics_budget_calc.py
+  - scripts/feel_sim.py
+  - scripts/game_feel_audit.py
+  - scripts/game_feel_jump_physics.py
+  - scripts/test_game_feel.py
+  - scripts/hit_feedback.py
+  - scripts/hit_feel_reference.py
+  - scripts/hit_feel_scaler.py
+  - scripts/hit_feel_simulator.py
+  - scripts/hit_feel_verifier.py
+  - scripts/jump_arc_simulator.py
+  - scripts/jump_feel_project_inspector.py
+  - scripts/jump_feel_scale_params.py
+  - scripts/jump_param_scaler.py
+  - scripts/platformer_jump_engine.py
+  - scripts/verify_jump_feel.py
+  - scripts/platformer_forgiveness.py
+  - scripts/jump_forgiveness_controller_auditor.py
+  - scripts/jump_forgiveness_reference.py
+  - scripts/jump_forgiveness_tick_simulator.py
+  - scripts/jump_forgiveness_tuning_calculator.py
+  - scripts/iframe_simulator.py
+  - scripts/iframes_spec.py
+  - scripts/iframes_sprite_previewer.py
+  - scripts/scaffold_iframes.py
+  - scripts/test_iframes.py
+  - scripts/camera_follow_2d.py
+  - scripts/audit_project_camera.py
+  - scripts/camera_follow_reference.py
+  - scripts/scale_camera_params.py
+  - scripts/verify_camera_sim.py
+  - scripts/verify_health_bar.py
+  - scripts/generate_death_config.py
+  - scripts/verify_death_timings.py
 veto_authority: agents/performance-qa-auditor.md
 ---
 
@@ -113,3 +189,7 @@ These are the most common production conflicts in game feel, VFX, and physics—
 - **Concrete Numbers & Formulas:** Never say *"add some hit stop"* or *"reduce particles."* Give actionable numbers like *"light hit 45 ms (3 frames @ 60fps), heavy hit 110 ms (7 frames @ 60fps), `trauma = +0.4`, decay `0.5/s`, `shake = trauma² * PerlinNoise`."*
 - **Exact Engine Terminology:** Use exact engine settings (`fx.Niagara.QualityLevel`, `FS_SleepDisable_Generic`, `Opaque Texture`, `Jolt Physics`, `Custom Vertex Streams`).
 - **Verification Step:** Close every intervention with how to test it (`stat NiagaraOverview`, Frame Debugger, `Debug -> Visible Collision Shapes`, 30 vs. 60 FPS camera-speed test).
+
+## Feel and Ambience Modules for 2D Games
+
+For 2D games, start from the ready modules listed in SKILL.md before writing new code: [game feel audit](../references/game-feel-audit.md), [hit feedback](../references/hit-feedback.md), [jump feel](../references/platformer-jump-feel.md), [jump forgiveness](../references/platformer-forgiveness.md), [invincibility frames](../references/invincibility-frames-2d.md), [camera follow](../references/camera-follow-2d.md), [health bar](../references/game-health-bar.md) and [enemy death effects](../references/game-enemy-death-effects.md). Scale their numbers to the project's resolution and tick rate, and run the module's verifier after every change.

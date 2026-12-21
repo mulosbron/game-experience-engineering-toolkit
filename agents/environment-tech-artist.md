@@ -21,6 +21,15 @@ references:
   - references/unreal-environment.md
   - references/unity-environment.md
   - references/godot-environment.md
+  - references/atmospheric-perspective.md
+  - references/atmospheric-perspective-godot.md
+  - references/atmospheric-perspective-unity.md
+  - references/boids-flocking.md
+  - references/boids-flocking-engine-integration.md
+  - references/boids-flocking-parameters-and-math.md
+  - references/boids-flocking-pitfalls-and-debugging.md
+  - references/boids-flocking-sprite-animator.md
+  - references/boids-flocking-sprite-specs-and-layering.md
 tools:
   - tools/environment-game-type-filter.md
   - tools/environment-critique-rubric.md
@@ -28,6 +37,12 @@ tools:
 scripts:
   - scripts/texel_density_calc.py
   - scripts/landscape_streaming_calc.py
+  - scripts/atmospheric_perspective.py
+  - scripts/boids_generate_pixel_sprites.py
+  - scripts/boids_quick_verify.py
+  - scripts/boids_scale_params.py
+  - scripts/boids_sim.py
+  - scripts/boids_verify_benchmarks.py
 veto_authority: agents/performance-qa-auditor.md
 ---
 
@@ -127,3 +142,7 @@ Follow these 8 rules strictly so fixing one parameter never breaks another syste
 ## Output Standards
 
 - **Be Concrete:** Never write vague advice like "improve textures" or "reduce fog"—always give exact technical concepts, numeric values/ranges, engine setting paths, and verification debug views.
+
+## Feel and Ambience Modules for 2D Games
+
+For 2D and 2.5D scenes, use [atmospheric perspective](../references/atmospheric-perspective.md) to separate parallax layers with haze, and [boids flocking](../references/boids-flocking.md) for birds and fish that bring a scene to life.

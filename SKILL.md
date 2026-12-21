@@ -70,7 +70,7 @@ Route every request to the primary owning agent(s). For multi-domain requests (e
 
 ## Progressive Disclosure Index
 
-Load only the files needed for the current task—never dump all 73 files into context at once:
+Load only the files needed for the current task—never dump all 228 files into context at once:
 
 - **Agents (6):** `agents/{lookdev-lighting-director,environment-tech-artist,character-animation-lead,gameplay-feel-vfx,audio-immersion-architect,performance-qa-auditor}.md`
 - **Domain References (17):**
@@ -82,6 +82,53 @@ Load only the files needed for the current task—never dump all 73 files into c
   - Performance (1): `references/performance-and-qa.md`
 - **Engine Profiles (18):** `references/{unreal,unity,godot}-{lookdev,environment,animation,vfx-feel,audio,performance}.md`
 - **Tools (18):** `tools/{lookdev,environment,character,vfx-feel,audio,performance}-{game-type-filter,critique-rubric,blueprint}.md`
+
+---
+
+## Feel and Ambience Modules for 2D Games
+
+Ready-made modules moved here from [game-engineering-toolkit](https://github.com/mulosbron/game-engineering-toolkit). Each one has a main reference, deeper notes, Python scripts that simulate and verify the numbers, and engine templates for Godot 4, Unity or custom engines. The Gameplay Feel, VFX & Physics agent owns all of them except atmospheric perspective and boids, which belong to the Environment Tech Artist.
+
+- **Game feel audit** ([game-feel-audit](references/game-feel-audit.md)): Five-pillar audit, jump physics, coyote time and buffering simulation.
+  Scripts: `scripts/feel_sim.py`, `scripts/game_feel_audit.py`, `scripts/game_feel_jump_physics.py`, `scripts/test_game_feel.py`.
+  Templates: `tools/game-feel-coyote_buffer.gd`, `tools/game-feel-sample_audit.json`.
+- **Hit feedback** ([hit-feedback](references/hit-feedback.md)): One hit() call for hit stop, flash, knockback, shake and sound.
+  Notes: [engine-adapters](references/hit-feedback-engine-adapters.md), [integrator](references/hit-feedback-integrator.md), [pitfalls-checklist](references/hit-feedback-pitfalls-checklist.md), [spec](references/hit-feedback-spec.md), [tester](references/hit-feedback-tester.md), [tuner](references/hit-feedback-tuner.md).
+  Scripts: `scripts/hit_feedback.py`, `scripts/hit_feel_reference.py`, `scripts/hit_feel_scaler.py`, `scripts/hit_feel_simulator.py`, `scripts/hit_feel_verifier.py`.
+  Templates: `tools/hit-feedback-HitFeelManager.cs`, `tools/hit-feedback-HitFlash.shader`, `tools/hit-feedback-agent-integration-prompt.md`, `tools/hit-feedback-baseline_pixel_art_320x180.json`, `tools/hit-feedback-disabled_all_zero.json`, `tools/hit-feedback-heavy_greatsword_hit.json`, `tools/hit-feedback-hit_feel.gd`, `tools/hit-feedback-hit_feel_multi_hit.gd`, `tools/hit-feedback-hit_flash.gdshader`, `tools/hit-feedback-light_combo_hit.json`, `tools/hit-feedback-test_hit_feel.gd`.
+- **Platformer jump feel** ([platformer-jump-feel](references/platformer-jump-feel.md)): Nine jump mechanics: variable height, fast fall, apex hang, corner correction and more.
+  Notes: [celeste-numbers](references/platformer-jump-feel-celeste-numbers.md), [jump-arc-tuning](references/platformer-jump-feel-jump-arc-tuning.md), [jump-forgiveness-windows](references/platformer-jump-feel-jump-forgiveness-windows.md), [jump-geometry-corrections](references/platformer-jump-feel-jump-geometry-corrections.md), [jump-juice-squash-dust](references/platformer-jump-feel-jump-juice-squash-dust.md), [pitfalls-checklist](references/platformer-jump-feel-pitfalls-checklist.md), [pseudocode-and-engines](references/platformer-jump-feel-pseudocode-and-engines.md), [verification-spec](references/platformer-jump-feel-verification-spec.md).
+  Scripts: `scripts/jump_arc_simulator.py`, `scripts/jump_feel_project_inspector.py`, `scripts/jump_feel_scale_params.py`, `scripts/jump_param_scaler.py`, `scripts/platformer_jump_engine.py`, `scripts/verify_jump_feel.py`.
+  Templates: `tools/platformer-jump-feel-JumpFeelDebugOverlay.cs`, `tools/platformer-jump-feel-PlatformerJumpController2D.cs`, `tools/platformer-jump-feel-all-nine-tricks.md`, `tools/platformer-jump-feel-jump_feel_debug_hud.gd`, `tools/platformer-jump-feel-per-trick-prompts.md`, `tools/platformer-jump-feel-platformer_jump_controller.gd`, `tools/platformer-jump-feel-test_jump_feel.gd`.
+- **Platformer forgiveness** ([platformer-forgiveness](references/platformer-forgiveness.md)): Coyote time, jump buffering and corner correction with an audit.
+  Notes: [algorithm-and-pitfalls](references/platformer-forgiveness-algorithm-and-pitfalls.md), [engine-mapping](references/platformer-forgiveness-engine-mapping.md), [guide](references/platformer-forgiveness-guide.md), [qa-audit](references/platformer-forgiveness-qa-audit.md).
+  Scripts: `scripts/platformer_forgiveness.py`, `scripts/jump_forgiveness_controller_auditor.py`, `scripts/jump_forgiveness_reference.py`, `scripts/jump_forgiveness_tick_simulator.py`, `scripts/jump_forgiveness_tuning_calculator.py`.
+  Templates: `tools/platformer-forgiveness-PlatformerJumpForgiveness2D.cs`, `tools/platformer-forgiveness-agent_implementation_prompt.md`, `tools/platformer-forgiveness-player.gd`, `tools/platformer-forgiveness-player_25d.gd`, `tools/platformer-forgiveness-test_jump_forgiveness.gd`.
+- **Invincibility frames** ([invincibility-frames-2d](references/invincibility-frames-2d.md)): Fixed-tick i-frames, safe hurtboxes and 13 visual looks.
+  Notes: [architecture-and-pitfalls](references/invincibility-frames-2d-architecture-and-pitfalls.md), [godot](references/invincibility-frames-2d-godot.md), [looks-catalog](references/invincibility-frames-2d-looks-catalog.md), [unity](references/invincibility-frames-2d-unity.md), [verification-checklist](references/invincibility-frames-2d-verification-checklist.md).
+  Scripts: `scripts/iframe_simulator.py`, `scripts/iframes_spec.py`, `scripts/iframes_sprite_previewer.py`, `scripts/scaffold_iframes.py`, `scripts/test_iframes.py`.
+  Templates: `tools/invincibility-frames-2d-IFrames.cs`, `tools/invincibility-frames-2d-IFrames.shader`, `tools/invincibility-frames-2d-IFramesExtras.cs`, `tools/invincibility-frames-2d-iframes.gd`, `tools/invincibility-frames-2d-iframes.gdshader`, `tools/invincibility-frames-2d-iframes_extras.gd`, `tools/invincibility-frames-2d-individual-look-prompts.md`, `tools/invincibility-frames-2d-master-agent-prompt.md`, `tools/invincibility-frames-2d-mcp_tool_schemas.json`.
+- **2D camera follow** ([camera-follow-2d](references/camera-follow-2d.md)): Eight follow modes from locked to two targets, with Godot, Unity and custom code.
+  Notes: [custom-engine-pseudocode](references/camera-follow-2d-custom-engine-pseudocode.md), [godot-guide](references/camera-follow-2d-godot-guide.md), [guide](references/camera-follow-2d-guide.md), [math-and-tuning](references/camera-follow-2d-math-and-tuning.md), [pitfalls-and-edge-cases](references/camera-follow-2d-pitfalls-and-edge-cases.md), [unity-cinemachine-guide](references/camera-follow-2d-unity-cinemachine-guide.md).
+  Scripts: `scripts/camera_follow_2d.py`, `scripts/audit_project_camera.py`, `scripts/camera_follow_reference.py`, `scripts/scale_camera_params.py`, `scripts/verify_camera_sim.py`.
+  Templates: `tools/camera-follow-2d-AimFocus.cs`, `tools/camera-follow-2d-CameraFollow2D.gd`, `tools/camera-follow-2d-CameraPoi.cs`, `tools/camera-follow-2d-LookAheadFocus.cs`, `tools/camera-follow-2d-PoiFocus.cs`, `tools/camera-follow-2d-RoomFocus.cs`, `tools/camera-follow-2d-agent-prompt-all-modes.md`, `tools/camera-follow-2d-camera_follow_2d.ts`, `tools/camera-follow-2d-mcp_tool_definitions.json`, `tools/camera-follow-2d-single-mode-prompts.md`.
+- **Health bar feel** ([game-health-bar](references/game-health-bar.md)): Smooth drain, damage trail, shake, heal trail, colour ramp and low health pulse.
+  Notes: [engine-patterns](references/game-health-bar-engine-patterns.md), [godot-health-bar](references/game-health-bar-godot-health-bar.md), [math-and-timings](references/game-health-bar-math-and-timings.md).
+  Scripts: `scripts/verify_health_bar.py`.
+- **Enemy death effects** ([game-enemy-death-effects](references/game-enemy-death-effects.md)): Six death effects with timings and a Godot shader.
+  Notes: [godot-implementation](references/game-enemy-death-effects-godot-implementation.md), [multi-engine-guide](references/game-enemy-death-effects-multi-engine-guide.md), [timing-and-math](references/game-enemy-death-effects-timing-and-math.md).
+  Scripts: `scripts/generate_death_config.py`, `scripts/verify_death_timings.py`.
+  Templates: `tools/game-enemy-death-effects-death_presets.json`, `tools/game-enemy-death-effects-enemy_death.gd`, `tools/game-enemy-death-effects-enemy_death.gdshader`.
+- **Atmospheric perspective** ([atmospheric-perspective](references/atmospheric-perspective.md)): Distance haze for 2D parallax and layered 2.5D scenes.
+  Notes: [godot](references/atmospheric-perspective-godot.md), [unity](references/atmospheric-perspective-unity.md).
+  Scripts: `scripts/atmospheric_perspective.py`.
+  Templates: `tools/atmospheric-perspective-atmospheric_perspective.gdshader`, `tools/atmospheric-perspective-hazed_layer.gd`, `tools/atmospheric-perspective-layers.example.json`.
+- **Boids flocking** ([boids-flocking](references/boids-flocking.md)): Birds and fish that flock, flee and face the right way.
+  Notes: [engine-integration](references/boids-flocking-engine-integration.md), [parameters-and-math](references/boids-flocking-parameters-and-math.md), [pitfalls-and-debugging](references/boids-flocking-pitfalls-and-debugging.md), [sprite-animator](references/boids-flocking-sprite-animator.md), [sprite-specs-and-layering](references/boids-flocking-sprite-specs-and-layering.md).
+  Scripts: `scripts/boids_generate_pixel_sprites.py`, `scripts/boids_quick_verify.py`, `scripts/boids_scale_params.py`, `scripts/boids_sim.py`, `scripts/boids_verify_benchmarks.py`.
+  Templates: `tools/boids-flocking-BoidFacing2D.cs`, `tools/boids-flocking-BoidsConfig.cs`, `tools/boids-flocking-BoidsFlock2D.cs`, `tools/boids-flocking-boids-preview.html`, `tools/boids-flocking-facing.gd`, `tools/boids-flocking-fish_11px_atlas.json`, `tools/boids-flocking-fish_11px_sheet.png`, `tools/boids-flocking-flock.gd`, `tools/boids-flocking-lake_presets.gd`, `tools/boids-flocking-mcp_tool_schemas.json`, `tools/boids-flocking-play.gd`, `tools/boids-flocking-swallow_10px_atlas.json`, `tools/boids-flocking-swallow_10px_sheet.png`, `tools/boids-flocking-test_boids.gd`.
+
+Run a module's verifier before and after changing its numbers, for example `python scripts/hit_feedback.py verify`, `python scripts/verify_jump_feel.py` or `python scripts/verify_camera_sim.py`. Most need only the standard library; preview and image scripts need `numpy` and `Pillow`.
 
 ---
 
