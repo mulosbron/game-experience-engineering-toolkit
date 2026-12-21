@@ -87,7 +87,7 @@ Load only the files needed for the current task—never dump all 228 files into 
 
 ## Feel and Ambience Modules for 2D Games
 
-Ready-made modules moved here from [game-engineering-toolkit](https://github.com/mulosbron/game-engineering-toolkit). Each one has a main reference, deeper notes, Python scripts that simulate and verify the numbers, and engine templates for Godot 4, Unity or custom engines. The Gameplay Feel, VFX & Physics agent owns all of them except atmospheric perspective and boids, which belong to the Environment Tech Artist.
+Ready-made modules moved here from [game-asset-engineering-toolkit](https://github.com/mulosbron/game-asset-engineering-toolkit). Each one has a main reference, deeper notes, Python scripts that simulate and verify the numbers, and engine templates for Godot 4, Unity or custom engines. The Gameplay Feel, VFX & Physics agent owns all of them except atmospheric perspective and boids, which belong to the Environment Tech Artist.
 
 - **Game feel audit** ([game-feel-audit](references/game-feel-audit.md)): Five-pillar audit, jump physics, coyote time and buffering simulation.
   Scripts: `scripts/feel_sim.py`, `scripts/game_feel_audit.py`, `scripts/game_feel_jump_physics.py`, `scripts/test_game_feel.py`.

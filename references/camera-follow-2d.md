@@ -2,7 +2,7 @@
 
 Choose the camera behavior that matches your game's pacing rather than locking straight onto the player or inventing an over-engineered rig. All reference constants below scale linearly with viewport size from a **`128 x 128 px` viewport at `60 Hz`** (`multiply px lengths by view_size / 128`).
 
-> **Note for Godot 4 Addon Users:** If the project uses the third-party `addons/phantom_camera` plugin (`PhantomCamera2D`, `PhantomCameraHost`), read the phantom-camera reference in game-engineering-toolkit as well. Use this reference for vanilla `Camera2D`, Unity Cinemachine 3, custom engines, and exact numerical tuning.
+> **Note for Godot 4 Addon Users:** If the project uses the third-party `addons/phantom_camera` plugin (`PhantomCamera2D`, `PhantomCameraHost`), read the phantom-camera reference in game-asset-engineering-toolkit as well. Use this reference for vanilla `Camera2D`, Unity Cinemachine 3, custom engines, and exact numerical tuning.
 
 ---
 

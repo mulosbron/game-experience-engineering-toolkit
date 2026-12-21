@@ -17,7 +17,7 @@ Run commands from this reference's directory (`skills/game-feel/`):
 | Full nine-trick platformer jump (variable height, fast fall, apex hang, wall reach, squash/dust) | See `references/platformer-jump-feel.md` |
 | Production Godot/Unity forgiveness + corner correction | See `references/platformer-forgiveness.md` (`scripts/platformer_forgiveness.py`) |
 | Production 8-reaction hitstop, flash, knockback & shake | See `references/hit-feedback.md` (`scripts/hit_feedback.py`) |
-| Collect and prioritize player playtest observations | See `playtest reference in game-engineering-toolkit` (`playtest_report.py`) |
+| Collect and prioritize player playtest observations | See `playtest reference in game-asset-engineering-toolkit` (`playtest_report.py`) |
 
 Every script supports `--json FILE` for structured output; if another step consumes the results, read the JSON instead of parsing stdout Markdown.
 
