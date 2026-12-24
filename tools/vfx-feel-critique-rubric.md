@@ -22,6 +22,12 @@
 
 ---
 
+## Readability Cap for Criteria 5 and 7
+
+Score both with `references/vfx-readability.md` open. If an effect's drawn edge does not match its real hit area, or a low tier effect is louder than an ultimate, neither criterion can score above 6, however polished the effect looks. Support the score with `scripts/vfx_readability_audit.py`.
+
+---
+
 ## Standard Audit Output Template (Mode A)
 
 Always deliver audit findings in this structure:

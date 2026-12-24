@@ -1,0 +1,21 @@
+{
+  "effects": [
+    {"name": "wand_bolt", "tier": "basic", "primary": "#9fd0e8", "secondary": ["#4a7fae"],
+     "primary_opacity": 0.8, "secondary_opacity": 0.4, "size": 60,
+     "fast": true, "motion_blur": true, "easing": "ease_out",
+     "timing_ms": {"anticipation": 60, "main": 180, "dissipation": 90}},
+    {"name": "ward", "tier": "defensive", "primary": "#8fb8c4", "secondary": ["#6b8f9e"],
+     "primary_opacity": 0.45, "secondary_opacity": 0.25, "size": 160, "easing": "ease_in_out",
+     "timing_ms": {"anticipation": 120, "main": 1500, "dissipation": 250}},
+    {"name": "ember_blast", "tier": "damage", "primary": "#f2b632", "secondary": ["#a8371c", "#5a3a22"],
+     "primary_opacity": 0.85, "secondary_opacity": 0.45, "size": 300,
+     "visual_extent": [150, 150], "hit_extent": [150, 150],
+     "team": "enemy", "indicator": "#f02a3a", "easing": "ease_out",
+     "timing_ms": {"anticipation": 450, "main": 220, "dissipation": 200}},
+    {"name": "sunfall", "tier": "ultimate", "primary": "#f5df28", "secondary": ["#c46a1a", "#4a2208"],
+     "primary_opacity": 0.95, "secondary_opacity": 0.5, "size": 700,
+     "visual_extent": [350, 350], "hit_extent": [350, 350],
+     "team": "enemy", "indicator": "#f02a3a", "easing": "ease_out",
+     "timing_ms": {"anticipation": 900, "main": 500, "dissipation": 400}}
+  ]
+}

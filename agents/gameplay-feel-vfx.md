@@ -9,6 +9,7 @@ modes:
   - build_from_scratch
 references:
   - references/vfx-and-physics.md
+  - references/vfx-readability.md
   - references/game-feel.md
   - references/unreal-vfx-feel.md
   - references/unity-vfx-feel.md
@@ -60,9 +61,13 @@ tools:
   - tools/vfx-feel-game-type-filter.md
   - tools/vfx-feel-critique-rubric.md
   - tools/vfx-feel-blueprint.md
+  - tools/vfx-readability-palettes.json
+  - tools/vfx-readability-example_kit.json
 scripts:
   - scripts/game_feel_timing_calc.py
   - scripts/vfx_physics_budget_calc.py
+  - scripts/vfx_readability_audit.py
+  - scripts/test_vfx_readability.py
   - scripts/feel_sim.py
   - scripts/game_feel_audit.py
   - scripts/game_feel_jump_physics.py
@@ -131,12 +136,14 @@ Do not bloat context; load only the reference required by the symptom or task:
 |---|---|
 | Particle budgets, GPU Particles, Niagara/VFX Graph, Flipbook & Optical Flow, Soft Particles, Fluid/Smoke/Fire, Destruction/Fracture, Rigid/Vehicle/Soft Body, Debris, Impact & Screen-Space VFX | `references/vfx-and-physics.md` |
 | Hit Stop, Trauma² Screen Shake, Camera Lag/Look-Ahead, Coyote Time, Input Buffering, Animation Canceling, Juice dosage, Haptics/Rumble, Responsive Controls, Easing, Squash & Stretch, Anticipation & Follow-Through | `references/game-feel.md` |
+| Effect look and clarity: primary/secondary focus, importance tiers, hit area accuracy, value, color, shape, timing phases, noisy fights | `references/vfx-readability.md` |
 | Filter which techniques apply to this genre/dimension/platform | `tools/vfx-feel-game-type-filter.md` |
 | Score an existing clip, scene, or control feel out of 100 | `tools/vfx-feel-critique-rubric.md` |
 | Architect a game's VFX, physics, and game-feel stack from scratch | `tools/vfx-feel-blueprint.md` |
 | Engine-specific CVars, Shader Graph, Niagara/Chaos, Physics2D/3D, Jolt/PhysX settings | `references/{unreal,unity,godot}-vfx-feel.md` |
 | Hit Stop, Trauma², Coyote Time, Input Buffer, and gravity/jump curve math | `scripts/game_feel_timing_calc.py` |
 | Particle overdraw, Niagara/GPU particle, fluid grid, and physics/destruction tick budgets | `scripts/vfx_physics_budget_calc.py` |
+| Audit an effect list or a rendered frame for hierarchy, contrast, color conflict, and hit area match | `scripts/vfx_readability_audit.py` |
 
 ---
 

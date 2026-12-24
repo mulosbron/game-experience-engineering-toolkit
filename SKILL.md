@@ -70,14 +70,14 @@ Route every request to the primary owning agent(s). For multi-domain requests (e
 
 ## Progressive Disclosure Index
 
-Load only the files needed for the current task—never dump all 228 files into context at once:
+Load only the files needed for the current task—never dump all 233 files into context at once:
 
 - **Agents (6):** `agents/{lookdev-lighting-director,environment-tech-artist,character-animation-lead,gameplay-feel-vfx,audio-immersion-architect,performance-qa-auditor}.md`
-- **Domain References (17):**
+- **Domain References (18):**
   - LookDev (6): `references/{lighting,shadows-and-occlusion,reflections,ray-tracing-and-path-tracing,post-processing-and-camera,anti-aliasing-and-upscaling}.md`
   - Environment (6): `references/{atmosphere-and-sky,materials-and-surfaces,water,foliage-and-nature,geometry-and-detail,world-building}.md`
   - Character (1): `references/animation-and-characters.md`
-  - VFX & Game Feel (2): `references/{vfx-and-physics,game-feel}.md`
+  - VFX & Game Feel (3): `references/{vfx-and-physics,vfx-readability,game-feel}.md`
   - Audio (1): `references/audio-immersion.md`
   - Performance (1): `references/performance-and-qa.md`
 - **Engine Profiles (18):** `references/{unreal,unity,godot}-{lookdev,environment,animation,vfx-feel,audio,performance}.md`
@@ -96,6 +96,9 @@ Ready-made modules moved here from [game-asset-engineering-toolkit](https://gith
   Notes: [engine-adapters](references/hit-feedback-engine-adapters.md), [integrator](references/hit-feedback-integrator.md), [pitfalls-checklist](references/hit-feedback-pitfalls-checklist.md), [spec](references/hit-feedback-spec.md), [tester](references/hit-feedback-tester.md), [tuner](references/hit-feedback-tuner.md).
   Scripts: `scripts/hit_feedback.py`, `scripts/hit_feel_reference.py`, `scripts/hit_feel_scaler.py`, `scripts/hit_feel_simulator.py`, `scripts/hit_feel_verifier.py`.
   Templates: `tools/hit-feedback-HitFeelManager.cs`, `tools/hit-feedback-HitFlash.shader`, `tools/hit-feedback-agent-integration-prompt.md`, `tools/hit-feedback-baseline_pixel_art_320x180.json`, `tools/hit-feedback-disabled_all_zero.json`, `tools/hit-feedback-heavy_greatsword_hit.json`, `tools/hit-feedback-hit_feel.gd`, `tools/hit-feedback-hit_feel_multi_hit.gd`, `tools/hit-feedback-hit_flash.gdshader`, `tools/hit-feedback-light_combo_hit.json`, `tools/hit-feedback-test_hit_feel.gd`.
+- **VFX readability** ([vfx-readability](references/vfx-readability.md)): What the player sees first, importance tiers, hit area accuracy, value and color bands, shape and timing. Works for 2D and 3D.
+  Scripts: `scripts/vfx_readability_audit.py`, `scripts/test_vfx_readability.py`.
+  Templates: `tools/vfx-readability-example_kit.json`, `tools/vfx-readability-palettes.json`.
 - **Platformer jump feel** ([platformer-jump-feel](references/platformer-jump-feel.md)): Nine jump mechanics: variable height, fast fall, apex hang, corner correction and more.
   Notes: [celeste-numbers](references/platformer-jump-feel-celeste-numbers.md), [jump-arc-tuning](references/platformer-jump-feel-jump-arc-tuning.md), [jump-forgiveness-windows](references/platformer-jump-feel-jump-forgiveness-windows.md), [jump-geometry-corrections](references/platformer-jump-feel-jump-geometry-corrections.md), [jump-juice-squash-dust](references/platformer-jump-feel-jump-juice-squash-dust.md), [pitfalls-checklist](references/platformer-jump-feel-pitfalls-checklist.md), [pseudocode-and-engines](references/platformer-jump-feel-pseudocode-and-engines.md), [verification-spec](references/platformer-jump-feel-verification-spec.md).
   Scripts: `scripts/jump_arc_simulator.py`, `scripts/jump_feel_project_inspector.py`, `scripts/jump_feel_scale_params.py`, `scripts/jump_param_scaler.py`, `scripts/platformer_jump_engine.py`, `scripts/verify_jump_feel.py`.

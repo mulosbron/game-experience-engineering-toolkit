@@ -1,0 +1,22 @@
+{
+  "source": "League of Legends VFX Style Guide (Riot Games VFX discipline, 2017), palette pages. Colors sampled from the PDF, shares rounded.",
+  "use": "Starting points for an original palette. Keep the structure (one dominant hue, one support, small dark and bright accents), change the hues to fit your game.",
+  "palettes": {
+    "void": [["#6c0067", 50], ["#421cad", 18], ["#e850ec", 13], ["#31002c", 13], ["#d12121", 6]],
+    "poison": [["#10ca25", 51], ["#0d4715", 30], ["#3e1251", 12], ["#cce420", 7]],
+    "heal": [["#5df36b", 51], ["#79c04b", 30], ["#f7d53c", 12], ["#f8fc6b", 7]],
+    "frost": [["#69d7ea", 55], ["#1f62ec", 30], ["#0007b0", 8], ["#a0fdfd", 7]],
+    "gunpowder": [["#f8c517", 56], ["#ba2d12", 19], ["#694022", 13], ["#ecee06", 6], ["#f8f882", 6]],
+    "arcane": [["#355cb0", 44], ["#06f7f7", 29], ["#a430ff", 14], ["#0007b0", 8], ["#a0fdfd", 5]],
+    "spectral": [["#5dfdd3", 56], ["#1db0a7", 20], ["#1fd651", 10], ["#0007b0", 7], ["#e2f4b4", 7]],
+    "nature": [["#7cff5c", 55], ["#fbfc3a", 18], ["#f0b82c", 14], ["#23bc2a", 7], ["#f3f7b8", 6]],
+    "celestial": [["#f9f443", 56], ["#fbba1d", 25], ["#f546c9", 7], ["#ee2467", 7], ["#fbd9d9", 5]],
+    "wind": [["#9db7b5", 55], ["#4dc7be", 25], ["#3182a3", 9], ["#c0fdf8", 7], ["#2b2c20", 4]],
+    "arcane_tech": [["#79ffff", 50], ["#084fe3", 23], ["#a41fdf", 11], ["#d9c9ff", 6], ["#dfffff", 5], ["#fde6ff", 5]],
+    "water": [["#2a6391", 53], ["#1e487a", 24], ["#0f283d", 12], ["#52aff7", 6], ["#c3f8ff", 5]]
+  },
+  "indicators": {
+    "ally": ["#28ecfc", "#23c7fc", "#1563fb", "#2b24fa", "#6324fa"],
+    "enemy": ["#fb1373", "#fb1261", "#fb0e2f", "#fb2f1d", "#fb5e1f"]
+  }
+}
