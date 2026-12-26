@@ -68,3 +68,16 @@
 - [ ] Do attacks define Cancel Windows (`Startup / Active / Recovery`) plus fair Anticipation and Follow-Through?
 - [ ] Does Squash & Stretch preserve volume and scale only the visual child node (never mutating colliders)?
 - [ ] Do Haptics/Rumble fire only when active input is `Gamepad` and reset motors to `0` on completion/disable?
+
+---
+
+## Meaningful Play & Choice-Molecule Feedback Framing (Salen & Zimmerman)
+
+Technical game feel only succeeds when it serves **meaningful play** (*Rules of Play*): every player action must be both **discernible** (immediately perceivable via hit-stop, flash, audio transient, camera response, or UI delta) and **integrated** (changing future state such as health, poise, positioning, or combo resources).
+
+When playtesters describe combat or movement as "floaty," "mushy," or "confusing," audit all five links of the **Choice Molecule** before tuning numbers:
+1. **Pre-action state:** Is the current threat, footing, or stamina readable before input?
+2. **Affordance / Telegraph:** Are attack wind-ups, cancel windows, or jump ledges clearly signaled?
+3. **Input execution:** Do Coyote Time, Input Buffering, and run curves honor player intent?
+4. **System outcome:** Does the hit/dodge produce an integrated state change (knockback, i-frames, resource shift)?
+5. **Feedback conveyance:** Do visual VFX, animation pose, and spatial audio fire on the exact same impact frame to close the loop?
